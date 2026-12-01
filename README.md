@@ -1,6 +1,36 @@
 # KLE Tech Exam Management System
 
+> ⚠️ **This project is currently under active development and testing. Some features may be incomplete, unstable, or subject to change. Expect bugs — use in production at your own risk.**
+
 End-to-end exam cycle automation for KLE Technological University — from course registration through timetable generation, seating, invigilation duty, formal orders, and notifications.
+
+---
+
+## ⚠️ Project status
+
+This project is in **active development and testing**. It is not yet stable for production use.
+
+| Area | Status |
+|---|---|
+| Core workflow (registration → duty) | ✅ Working |
+| Exam cycle ODD / EVEN scoping | ✅ Working |
+| Student / faculty / HOD portals | ✅ Working |
+| PDF generation (timetable, seating, hall tickets) | ✅ Working |
+| Notifications (mock channel) | ✅ Working |
+| Notifications (email / Web Push) | 🧪 Testing |
+| PWA offline support | 🧪 Testing |
+| LAN / multi-device server mode | 🧪 Testing |
+| Docker production deployment | 🧪 Testing |
+| Load tested on PostgreSQL + multiple workers | ⏳ Pending |
+| Email SMTP with real provider | ⏳ Pending |
+
+**Known issues:**
+- The app may crash or behave unexpectedly on first run if the database is not seeded (`python -m app.seed.run`)
+- Some edge cases in ODD/EVEN cycle switching may cause the dashboard to reload incorrectly — a manual page refresh fixes it
+- Large PDF generation (400+ blocks) can time out on low-spec machines
+- Push notifications require VAPID keys to be configured — the default `mock` provider does nothing silently
+
+> If you encounter a crash or unexpected behaviour, open an issue with the browser console error and the backend log line.
 
 ---
 
