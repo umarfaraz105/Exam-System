@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block heading %}Order: Question Paper Setting{% endblock %}
+{% block body %}
+<p class="justify">You are hereby appointed to set the question paper(s) listed below for the {{ academic_year }} examinations.
+Submit the question paper and its scheme of valuation in a sealed cover to the Exam Section on or before the due date.</p>
+<table widths="16,34,12,12,12,14">
+  <tr><th>Course</th><th>Course name</th><th>Credits</th><th>Max marks</th><th>Duration</th><th>Due date</th></tr>
+  {% for c in courses %}
+  <tr>
+    <td><b>{{ c.course_code }}</b></td><td>{{ c.course_name }}{% if c.remarks %}<br/><span class="muted">{{ c.remarks }}</span>{% endif %}</td>
+    <td>{{ c.credits }}</td><td>{{ c.max_marks }}</td><td>{{ c.duration }}</td><td>{{ c.due_date or "As notified" }}</td>
+  </tr>
+  {% endfor %}
+</table>
+<p>Total papers: <b>{{ total }}</b>. Maintain strict confidentiality; do not share the question paper by e-mail or messaging apps.</p>
+{% endblock %}

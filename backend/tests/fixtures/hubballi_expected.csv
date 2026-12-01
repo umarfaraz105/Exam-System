@@ -1,0 +1,127 @@
+page,department,semester,date,weekday,code,subject_name,start_time,end_time,session,note
+2,Automation and Robotics,VII,25/11/2025,Tuesday,24EARC401,Industrial Data Networks,14:00,17:00,Afternoon,
+2,Automation and Robotics,VII,27/11/2025,Thursday,17EARE401,Mobile Robotics & Perception,14:00,17:00,Afternoon,
+2,Automation and Robotics,VII,29/11/2025,Saturday,15EHSA401,"Constitution of India, Professional Ethics and Environmental Studies",14:00,17:00,Afternoon,red text
+2,Automation and Robotics,VII,02/12/2025,Tuesday,17EARE402,Design of Automatic Machinery,14:00,17:00,Afternoon,
+2,Automation and Robotics,VII,04/12/2025,Thursday,23EARE403,Industrial Internet of Things,14:00,17:00,Afternoon,
+3,Biotechnology,VII,24/11/2025,Monday,25EBTC401,Downstream Processing Technology,14:00,17:00,Afternoon,
+3,Biotechnology,VII,26/11/2025,Wednesday,24EBTE406,Food Processing Technology,14:00,17:00,Afternoon,
+3,Biotechnology,VII,29/11/2025,Saturday,15EHSA401,"Constitution of India, Professional Ethics and Environmental Studies",14:00,17:00,Afternoon,red text
+3,Biotechnology,VII,01/12/2025,Monday,24EBTC402,Bioprocess Equipment Design,14:00,17:00,Afternoon,
+3,Biotechnology,VII,03/12/2025,Wednesday,22EBTE401,Environmental Biotechnology,14:00,17:00,Afternoon,
+3,Biotechnology,VII,05/12/2025,Friday,24EBTE404,Biopharmaceuticals,14:00,17:00,Afternoon,
+4,Computer Science and Engineering,VII,25/11/2025,Tuesday,24ECSC404,Big Data Analytics,14:00,16:00,Afternoon,
+4,Computer Science and Engineering,VII,26/11/2025,Wednesday,23ECSC305,Cloud Computing,14:00,17:00,Afternoon,two exams same date
+4,Computer Science and Engineering,VII,26/11/2025,Wednesday,23ECSC303,Computer Networks-2,14:00,17:00,Afternoon,two exams same date
+4,Computer Science and Engineering,VII,27/11/2025,Thursday,24ECSC403,Cryptography and Network Security,14:00,16:00,Afternoon,
+4,Computer Science and Engineering,VII,29/11/2025,Saturday,15EHSA401,"Constitution of India, Professional Ethics and Environmental Studies",14:00,17:00,Afternoon,red text
+4,Computer Science and Engineering,VII,01/12/2025,Monday,18EMAB102,Multivariable Calculus,14:00,17:00,Afternoon,
+4,Computer Science and Engineering,VII,02/12/2025,Tuesday,25ECSE466,Agentic AI,14:00,16:00,Afternoon,
+4,Computer Science and Engineering,VII,03/12/2025,Wednesday,20EMAB209,Applied Statistics with R,14:00,17:00,Afternoon,two exams same date
+4,Computer Science and Engineering,VII,03/12/2025,Wednesday,15EMAB243,Vector Calculus and Linear Algebra,14:00,17:00,Afternoon,two exams same date
+4,Computer Science and Engineering,VII,04/12/2025,Thursday,22ECSE415,Wireless Communication Networks,14:00,17:00,Afternoon,
+4,Computer Science and Engineering,VII,06/12/2025,Saturday,24EECE434,5G and Software Defined Networking,14:00,17:00,Afternoon,
+5,Computer Science and Engineering (Artificial Intelligence),VII,25/11/2025,Tuesday,24ECAC404,Big Data Analytics,14:00,16:00,Afternoon,
+5,Computer Science and Engineering (Artificial Intelligence),VII,27/11/2025,Thursday,24ECAC403,Cryptography and Network Security,14:00,16:00,Afternoon,
+5,Computer Science and Engineering (Artificial Intelligence),VII,29/11/2025,Saturday,15EHSA401,"Constitution of India, Professional Ethics and Environmental Studies",14:00,17:00,Afternoon,red text
+5,Computer Science and Engineering (Artificial Intelligence),VII,02/12/2025,Tuesday,25ECAE426,Agentic AI,14:00,16:00,Afternoon,
+5,Computer Science and Engineering (Artificial Intelligence),VII,04/12/2025,Thursday,22ECSE415,Wireless Communication Networks,14:00,17:00,Afternoon,
+6,Civil Engineering,VII,25/11/2025,Tuesday,24ECVC401,Pre-Stressed Concrete,14:00,17:00,Afternoon,
+6,Civil Engineering,VII,27/11/2025,Thursday,15ECVC307,Estimation and Costing,14:00,17:00,Afternoon,
+6,Civil Engineering,VII,29/11/2025,Saturday,15EHSA401,"Constitution of India, Professional Ethics and Environmental Studies",14:00,17:00,Afternoon,red text
+6,Civil Engineering,VII,01/12/2025,Monday,18EMAB102,Multivariable Calculus,14:00,17:00,Afternoon,
+6,Civil Engineering,VII,02/12/2025,Tuesday,18ECVE401,Construction Methods,14:00,17:00,Afternoon,
+6,Civil Engineering,VII,04/12/2025,Thursday,22ECVE401,Advanced Project Management,14:00,17:00,Afternoon,
+6,Civil Engineering,VII,05/12/2025,Friday,15EMAB241,Vector Calculus and Differential Equations,14:00,17:00,Afternoon,two exams same date; code inline in brackets
+6,Civil Engineering,VII,05/12/2025,Friday,15ECVC204,Environmental Engineering,14:00,17:00,Afternoon,two exams same date; code inline in brackets
+6,Civil Engineering,VII,06/12/2025,Saturday,15ECVE409,Air Pollution,14:00,17:00,Afternoon,
+6,Civil Engineering,VII,08/12/2025,Monday,15ECVE407,Solid Waste Management,14:00,17:00,Afternoon,
+6,Civil Engineering,VII,10/12/2025,Wednesday,15ECVE402,Advanced RCC,14:00,17:00,Afternoon,
+6,Civil Engineering,VII,12/12/2025,Friday,15ECVE401,Design of Sub-structures,14:00,17:00,Afternoon,
+7,Electronics and Communication Engineering,VII,24/11/2025,Monday,25EECC403,Wireless and Mobile Networks,14:00,16:00,Afternoon,two exams same date; same name different code
+7,Electronics and Communication Engineering,VII,24/11/2025,Monday,24EECC403,Wireless and Mobile Networks,14:00,16:00,Afternoon,two exams same date; same name different code
+7,Electronics and Communication Engineering,VII,25/11/2025,Tuesday,22EECC305,Automotive Electronics,14:00,16:00,Afternoon,
+7,Electronics and Communication Engineering,VII,26/11/2025,Wednesday,25EECE421,OOPS using C ++,14:00,16:00,Afternoon,
+7,Electronics and Communication Engineering,VII,27/11/2025,Thursday,21EECC209,Electromagnetic Fields & Waves,14:00,16:00,Afternoon,
+7,Electronics and Communication Engineering,VII,29/11/2025,Saturday,15EHSA401,"Constitution of India, Professional Ethics and Environmental Studies",14:00,17:00,Afternoon,red text
+7,Electronics and Communication Engineering,VII,01/12/2025,Monday,25EECE406,AUTOSAR,14:00,16:00,Afternoon,
+7,Electronics and Communication Engineering,VII,02/12/2025,Tuesday,23EECC306,Computer Communication Networks I,14:00,17:00,Afternoon,
+7,Electronics and Communication Engineering,VII,03/12/2025,Wednesday,25EECE438,Agentic AI,14:00,16:00,Afternoon,
+7,Electronics and Communication Engineering,VII,05/12/2025,Friday,24EECE432,Wireless & Mobile Communication,14:00,17:00,Afternoon,
+7,Electronics and Communication Engineering,VII,06/12/2025,Saturday,24EECE434,5G and Software Defined Networking,14:00,17:00,Afternoon,
+7,Electronics and Communication Engineering,VII,08/12/2025,Monday,23EECE411,Microwave & Antennas,14:00,17:00,Afternoon,
+7,Electronics and Communication Engineering,VII,10/12/2025,Wednesday,25EECE450,Embedded Linux,14:00,17:00,Afternoon,
+8,Electronics and Communication Engineering (Industry Integrated),VII,24/11/2025,Monday,25EEIC412,Wireless and Mobile Networks,14:00,16:00,Afternoon,
+8,Electronics and Communication Engineering (Industry Integrated),VII,26/11/2025,Wednesday,25EECE421,OOPS using C ++,14:00,16:00,Afternoon,
+8,Electronics and Communication Engineering (Industry Integrated),VII,29/11/2025,Saturday,15EHSA401,"Constitution of India, Professional Ethics and Environmental Studies",14:00,17:00,Afternoon,red text
+8,Electronics and Communication Engineering (Industry Integrated),VII,01/12/2025,Monday,25EECE406,AUTOSAR,14:00,16:00,Afternoon,
+8,Electronics and Communication Engineering (Industry Integrated),VII,03/12/2025,Wednesday,25EECE438,Agentic AI,14:00,16:00,Afternoon,
+8,Electronics and Communication Engineering (Industry Integrated),VII,05/12/2025,Friday,24EECE432,Wireless & Mobile Communication,14:00,17:00,Afternoon,
+8,Electronics and Communication Engineering (Industry Integrated),VII,06/12/2025,Saturday,24EECE434,5G and Software Defined Networking,14:00,17:00,Afternoon,
+8,Electronics and Communication Engineering (Industry Integrated),VII,08/12/2025,Monday,23EECE411,Microwave & Antennas,14:00,17:00,Afternoon,
+9,Electronics and Communication Engineering (VLSI Design and Technology),VII,26/11/2025,Wednesday,25EVTE417,Low Power VLSI Circuits,14:00,16:00,Afternoon,
+9,Electronics and Communication Engineering (VLSI Design and Technology),VII,29/11/2025,Saturday,15EHSA401,"Constitution of India, Professional Ethics and Environmental Studies",14:00,17:00,Afternoon,red text
+10,Electrical and Electronics Engineering,VII,24/11/2025,Monday,25EEEC401,Power System Modelling Operation & Control,14:00,16:00,Afternoon,
+10,Electrical and Electronics Engineering,VII,26/11/2025,Wednesday,19EEEE401,Flexible AC Transmission Systems,14:00,17:00,Afternoon,
+10,Electrical and Electronics Engineering,VII,29/11/2025,Saturday,15EHSA401,"Constitution of India, Professional Ethics and Environmental Studies",14:00,17:00,Afternoon,red text
+10,Electrical and Electronics Engineering,VII,01/12/2025,Monday,25EEEE404,AUTOSAR,14:00,16:00,Afternoon,split from 25EEEE404/25EECE406 (one cell two codes)
+10,Electrical and Electronics Engineering,VII,01/12/2025,Monday,25EECE406,AUTOSAR,14:00,16:00,Afternoon,split from 25EEEE404/25EECE406 (one cell two codes)
+11,Mechanical Engineering,VII,25/11/2025,Tuesday,25EMEE401,Mechanics of Composite Materials,14:00,17:00,Afternoon,code inline in brackets
+11,Mechanical Engineering,VII,25/11/2025,Tuesday,15EMEE402,Design of Automotive Power Train,14:00,17:00,Afternoon,code inline in brackets
+11,Mechanical Engineering,VII,27/11/2025,Thursday,23EMEC304,Metrology and Quality Engineering,14:00,17:00,Afternoon,code inline in brackets
+11,Mechanical Engineering,VII,27/11/2025,Thursday,25EMEE402,Dynamics & Durability of Vehicles,14:00,16:00,Afternoon,time override (2.00PM to 4.00PM)
+11,Mechanical Engineering,VII,29/11/2025,Saturday,15EHSA401,"Constitution of India, Professional Ethics and Environmental Studies",14:00,17:00,Afternoon,red text
+11,Mechanical Engineering,VII,02/12/2025,Tuesday,24EMEC401,Heat and Mass Transfer,14:00,17:00,Afternoon,
+11,Mechanical Engineering,VII,04/12/2025,Thursday,15EMEC301,Fluid Mechanics & Hydraulic Machines,14:00,17:00,Afternoon,
+11,Mechanical Engineering,VII,05/12/2025,Friday,16EHSC301,Professional Aptitude and Logical Reasoning,14:00,17:00,Afternoon,red text
+11,Mechanical Engineering,VII,06/12/2025,Saturday,25EMEC401,I C Engines,14:00,16:00,Afternoon,time override (2.00PM to 4.00PM); name printed "I C Engines"
+11,Mechanical Engineering,VII,06/12/2025,Saturday,19EMEC401,IC Engines,14:00,17:00,Afternoon,
+11,Mechanical Engineering,VII,08/12/2025,Monday,15EMEE407,Computational Heat Transfer and Fluid Flow,14:00,17:00,Afternoon,
+11,Mechanical Engineering,VII,08/12/2025,Monday,24EMEE405,HVAC Systems,14:00,17:00,Afternoon,
+11,Mechanical Engineering,VII,10/12/2025,Wednesday,24EMEE401,Operations Research,14:00,17:00,Afternoon,five exams same date
+11,Mechanical Engineering,VII,10/12/2025,Wednesday,15EMEE406,Supply Chain Management,14:00,17:00,Afternoon,five exams same date
+11,Mechanical Engineering,VII,10/12/2025,Wednesday,24EMEE404,"Design of Jigs, Fixtures and Press Tools",14:00,16:00,Afternoon,five exams same date; time override (2.00PM to 4.00PM)
+11,Mechanical Engineering,VII,10/12/2025,Wednesday,15EMEE417,Modern Trends in Manufacturing,14:00,17:00,Afternoon,five exams same date
+11,Mechanical Engineering,VII,10/12/2025,Wednesday,15EMEE405,Operations Management,14:00,17:00,Afternoon,five exams same date
+12,Bachelor of Computer Applications,V,01/12/2025,Monday,24EBCC301,Cloud Computing,14:00,17:00,Afternoon,same name different code
+12,Bachelor of Computer Applications,V,01/12/2025,Monday,22EBCC301,Cloud Computing,14:00,17:00,Afternoon,same name different code
+12,Bachelor of Computer Applications,V,03/12/2025,Wednesday,24EBCC302,Advanced JAVA Programming,14:00,17:00,Afternoon,same name different code
+12,Bachelor of Computer Applications,V,03/12/2025,Wednesday,22EBCC302,Advanced JAVA Programming,14:00,17:00,Afternoon,same name different code
+12,Bachelor of Computer Applications,V,05/12/2025,Friday,24EBCC303,Machine Learning,14:00,17:00,Afternoon,
+12,Bachelor of Computer Applications,V,05/12/2025,Friday,22EBCC105,Object-Oriented Programming in C++,14:00,17:00,Afternoon,
+12,Bachelor of Computer Applications,V,08/12/2025,Monday,24EBCE301,Cyber Security,14:00,17:00,Afternoon,
+12,Bachelor of Computer Applications,V,10/12/2025,Wednesday,24EBCC304,Natural Language Processing and Gen AI,14:00,16:00,Afternoon,time override printed on its own line
+13,Bachelor of Commerce,V,24/11/2025,Monday,23MBCC301,Data and Decisions for Manager,14:00,16:00,Afternoon,time override printed on its own line (red)
+13,Bachelor of Commerce,V,26/11/2025,Wednesday,23MBCC302,Company Law and Secretarial Practice,14:00,17:00,Afternoon,
+13,Bachelor of Commerce,V,29/11/2025,Saturday,23MBCC303,Start up and Entrepreneurship Management,14:00,17:00,Afternoon,
+13,Bachelor of Commerce,V,01/12/2025,Monday,23MBCE301,Strategic Business Leadership,14:00,17:00,Afternoon,two exams same date
+13,Bachelor of Commerce,V,01/12/2025,Monday,23MBCE302,Strategic Business Leader,14:00,17:00,Afternoon,two exams same date
+13,Bachelor of Commerce,V,03/12/2025,Wednesday,23MBCE303,Strategic Financial Reporting,14:00,17:00,Afternoon,two exams same date
+13,Bachelor of Commerce,V,03/12/2025,Wednesday,23MBCE304,Strategic Business Reporting,14:00,17:00,Afternoon,two exams same date
+13,Bachelor of Commerce,V,05/12/2025,Friday,23MBCE305,Modern Performance Management,14:00,17:00,Afternoon,two exams same date
+13,Bachelor of Commerce,V,05/12/2025,Friday,23MBCE306,Advanced Performance Management,14:00,17:00,Afternoon,two exams same date
+14,Bachelor of Business Administration,V,24/11/2025,Monday,21MBAC301,Quality Management,14:00,17:00,Afternoon,
+14,Bachelor of Business Administration,V,26/11/2025,Wednesday,21MBAC302,Legal Environment and IPR,14:00,17:00,Afternoon,
+14,Bachelor of Business Administration,V,29/11/2025,Saturday,25MBAC301,Emerging Technologies in Business,14:00,16:00,Afternoon,time override printed beside code (red)
+14,Bachelor of Business Administration,V,01/12/2025,Monday,24MBAC301,Supply Chain Management,14:00,17:00,Afternoon,
+14,Bachelor of Business Administration,V,03/12/2025,Wednesday,23MBAE311,HR Planning and Talent Acquisition,14:00,17:00,Afternoon,three exams same date
+14,Bachelor of Business Administration,V,03/12/2025,Wednesday,23MBAE321,Sales and Distribution Management,14:00,17:00,Afternoon,three exams same date
+14,Bachelor of Business Administration,V,03/12/2025,Wednesday,23MBAE331,Security Analysis and Portfolio Management,14:00,17:00,Afternoon,three exams same date
+14,Bachelor of Business Administration,V,05/12/2025,Friday,23MBAE312,Industrial and Labour Law,14:00,17:00,Afternoon,three exams same date
+14,Bachelor of Business Administration,V,05/12/2025,Friday,23MBAE322,Integrated Marketing Communication,14:00,17:00,Afternoon,three exams same date
+14,Bachelor of Business Administration,V,05/12/2025,Friday,24MBAE341,Advanced Financial Management,14:00,17:00,Afternoon,three exams same date
+15,Biomedical Engineering,VII,24/11/2025,Monday,22EBMC401,Medical Imaging Systems,14:00,17:00,Afternoon,
+15,Biomedical Engineering,VII,26/11/2025,Wednesday,22EBME433,Rehabilitation Engineering,14:00,17:00,Afternoon,
+15,Biomedical Engineering,VII,29/11/2025,Saturday,15EHSA401,"Constitution of India, Professional Ethics and Environmental Studies",14:00,17:00,Afternoon,red text
+15,Biomedical Engineering,VII,01/12/2025,Monday,22EBME422,Introduction to Deep Learning,14:00,17:00,Afternoon,
+15,Biomedical Engineering,VII,03/12/2025,Wednesday,25EBMC402,Generative AI,14:00,17:00,Afternoon,
+16,Chemical Engineering,VII,25/11/2025,Tuesday,22ECEC401,Process Equipment Design & Drawing,14:00,18:00,Afternoon,time override (2.00PM to 6.00PM) = 4 hours; flag for review (may be a typo in the source)
+16,Chemical Engineering,VII,27/11/2025,Thursday,22ECEC402,Process Control & IIOT,14:00,17:00,Afternoon,
+16,Chemical Engineering,VII,29/11/2025,Saturday,15EHSA401,"Constitution of India, Professional Ethics and Environmental Studies",14:00,17:00,Afternoon,red text
+16,Chemical Engineering,VII,02/12/2025,Tuesday,22ECEE403,Instrumental Methods of Analysis,14:00,17:00,Afternoon,
+16,Chemical Engineering,VII,04/12/2025,Thursday,22ECEE404,Waste Management,14:00,17:00,Afternoon,
+16,Chemical Engineering,VII,06/12/2025,Saturday,22ECEE405,Petroleum & Petrochemicals Engineering,14:00,17:00,Afternoon,
+17,Bachelor of Science in Fashion and Apparel Design,V,25/11/2025,Tuesday,25DFDC301,AI in Fashion Design,14:00,17:00,Afternoon,
+17,Bachelor of Science in Fashion and Apparel Design,V,27/11/2025,Thursday,24DFDC302,Fashion Sustainability and Innovation,14:00,17:00,Afternoon,
+17,Bachelor of Science in Fashion and Apparel Design,V,29/11/2025,Saturday,25DFDC302,Fashion Retail Marketing and Merchandising,14:00,17:00,Afternoon,
+17,Bachelor of Science in Fashion and Apparel Design,V,02/12/2025,Tuesday,25DFDC303,Entrepreneurship Development,14:00,17:00,Afternoon,

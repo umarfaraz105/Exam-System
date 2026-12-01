@@ -1,0 +1,40 @@
+/*
+ * THEME TOKENS - the ONLY place colours/fonts/radii/shadows are defined.
+ * Values are the official KLE Tech visual identity (red & white) from the ISA wireframe brand sheet:
+ * Primary Red #C8102E, Dark Red #9E0B23, Light Red Tint #FDECEE, Off-white Panel #F8F8F8, Inter.
+ * RGB triplets (space separated) so Tailwind can apply opacity.
+ */
+:root {
+  --brand: 200 16 46;          /* #C8102E primary red: buttons, active nav, links, stepper */
+  --brand-dark: 158 11 35;     /* #9E0B23 hover, header strip, selected tab text */
+  --brand-light: 253 236 238;  /* #FDECEE banner background, selected rows */
+  --brand-contrast: 255 255 255;
+  --brand-deep: 74 10 24;      /* #4A0A18 deepest red: the login left panel behind the campus photo */
+  --accent: 178 106 0;         /* amber accent used for warnings */
+  /* Student portal group: change these three triplets and ONLY the student portal restyles. Defaults point at the common
+     brand tokens, so today the student look is the same red/white as every other portal. */
+  --student-accent: var(--brand);          /* gradient end of the next-exam tile, focus ring of student actions */
+  --student-surface: var(--surface);       /* card bodies and text/ornaments on the tile */
+  --student-header: var(--brand-dark);     /* gradient start of the next-exam tile */
+  --surface: 255 255 255;
+  --surface-alt: 248 248 248;  /* #F8F8F8 section backgrounds, table header row */
+  --page: 245 245 246;
+  --ink: 17 17 17;             /* #111111 page titles */
+  --charcoal: 43 43 43;        /* #2B2B2B body, tables */
+  --ink-muted: 115 115 122;    /* labels, AA contrast on white and #F8F8F8 */
+  --line: 229 229 229;
+  --ok: 46 125 50;
+  --warn: 178 106 0;
+  --danger: 200 16 46;
+  --info: 21 101 192;
+  /* seating & roster tints */
+  --tint-1: 250 218 221; --tint-2: 255 232 204; --tint-3: 255 244 191;
+  --tint-4: 220 240 220; --tint-5: 220 233 248; --tint-6: 232 221 243;
+  --hall-visit: 244 182 190;
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --radius-card: 0.875rem;
+  /* elevation: soft, slightly warm-red shadows keep cards light but separated from the page */
+  --shadow-card: 0 1px 2px rgb(17 17 17 / 0.04), 0 1px 3px rgb(17 17 17 / 0.05);
+  --shadow-lift: 0 8px 24px -6px rgb(17 17 17 / 0.14), 0 2px 6px rgb(17 17 17 / 0.06);
+  --shadow-pop: 0 24px 56px -12px rgb(60 6 18 / 0.45);
+}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block heading %}Order: Examination Supervision Duty{% endblock %}
+{% block body %}
+<p class="justify">You are hereby appointed for examination duty during the {{ academic_year }} examinations as detailed below.
+Please report to the Exam Section at least {{ report_minutes_before }} minutes before the start of each session.</p>
+<table widths="18,14,22,18,28">
+  <tr><th>Date</th><th>Session</th><th>Time</th><th>Duty</th><th>Block / room</th></tr>
+  {% for d in duties %}
+  <tr>
+    <td><b>{{ d.date_text }}</b><br/><span class="muted">{{ d.day }}</span></td>
+    <td>{{ d.session_label }}</td>
+    <td>{{ d.start_time_label }}{% if d.end_time_label %} – {{ d.end_time_label }}{% endif %}</td>
+    <td>{{ d.duty_label }}</td>
+    <td>{{ d.where }}</td>
+  </tr>
+  {% endfor %}
+</table>
+<p>Total duties: <b>{{ total_duties }}</b>.</p>
+<ul>
+  <li>Exchanges are allowed only through the duty exchange in the faculty portal (peer acceptance and the Principal's approval).</li>
+  <li>Mobile phones are not permitted in the examination hall during the session.</li>
+</ul>
+{% endblock %}

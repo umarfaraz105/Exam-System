@@ -1,0 +1,2 @@
+# ADR-0004 JWT + permission matrix
+Context: three role tiers with finer duties (HOD, Dean, Principal). Decision: stateless JWT carrying user id; role/permissions resolved from the DB per request via a code-defined matrix; flags (is_principal etc.) checked in services. Alternatives: DB-driven ACL (heavier), session cookies (not stateless). Consequences: instant deactivation (user re-read each request); a DB hit per request, mitigated by indexes/caching later.

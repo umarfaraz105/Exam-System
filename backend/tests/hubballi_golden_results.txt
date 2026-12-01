@@ -1,0 +1,1370 @@
+================================================================================
+PHASE 12A GOLDEN FIXTURE TEST - COMPREHENSIVE RESULTS
+Date: 21 November 2026
+================================================================================
+
+SUMMARY
+Ground truth entries: 126
+Extracted entries: 314
+False positives: 188
+Per-entry accuracy: 0/126 = 0.0%
+
+PER-ENTRY ACCURACY (all 5 fields correct)
+Entries: 0
+Total: 126
+Accuracy: 0.0%
+
+PER-FIELD ACCURACY (denominator: 126)
+  date      :   0.0% (  0/126 correct)
+  weekday   :   0.0% (  0/126 correct)
+  code      :   0.0% (  0/126 correct)
+  name      :   0.0% (  0/126 correct)
+  time      :   0.0% (  0/126 correct)
+
+PER-DEPARTMENT ACCURACY
+  Automation and Robotics                           :   0.0% ( 0/ 5 entries correct)
+  Bachelor of Business Administration               :   0.0% ( 0/10 entries correct)
+  Bachelor of Commerce                              :   0.0% ( 0/ 9 entries correct)
+  Bachelor of Computer Applications                 :   0.0% ( 0/ 8 entries correct)
+  Bachelor of Science in Fashion and Apparel Design :   0.0% ( 0/ 4 entries correct)
+  Biomedical Engineering                            :   0.0% ( 0/ 5 entries correct)
+  Biotechnology                                     :   0.0% ( 0/ 6 entries correct)
+  Chemical Engineering                              :   0.0% ( 0/ 6 entries correct)
+  Civil Engineering                                 :   0.0% ( 0/12 entries correct)
+  Computer Science and Engineering                  :   0.0% ( 0/11 entries correct)
+  Computer Science and Engineering (Artificial Intelligence):   0.0% ( 0/ 5 entries correct)
+  Electrical and Electronics Engineering            :   0.0% ( 0/ 5 entries correct)
+  Electronics and Communication Engineering         :   0.0% ( 0/13 entries correct)
+  Electronics and Communication Engineering (Industry Integrated):   0.0% ( 0/ 8 entries correct)
+  Electronics and Communication Engineering (VLSI Design and Technology):   0.0% ( 0/ 2 entries correct)
+  Mechanical Engineering                            :   0.0% ( 0/17 entries correct)
+
+FALSE POSITIVES
+Total: 188
+
+  Entry 127: 'eee' (confidence: 0.31)
+  Entry 128: '2.00PM to 5.00PM' (confidence: 0.54)
+  Entry 129: '|' (confidence: 0.22)
+  Entry 130: 'Pecan' (confidence: 0.00)
+  Entry 131: '2.00PM to 4.00PM' (confidence: 0.27)
+  Entry 132: 'i wie' (confidence: 0.45)
+  Entry 133: '| eee' (confidence: 0.32)
+  Entry 134: '200PMt te 8.00PM' (confidence: 0.17)
+  Entry 135: '_' (confidence: 0.22)
+  Entry 136: 'fo' (confidence: 0.17)
+  Entry 137: '2.00PM to SanPMt' (confidence: 0.28)
+  Entry 138: ')' (confidence: 0.00)
+  Entry 139: 'Pek' (confidence: 0.11)
+  Entry 140: '2anP9t 0 8.00PM' (confidence: 0.06)
+  Entry 141: 'ee' (confidence: 0.10)
+  Entry 142: '‘ee.' (confidence: 0.41)
+  Entry 143: '2.0% 6 SoneMt' (confidence: 0.30)
+  Entry 144: 'C—O' (confidence: 0.00)
+  Entry 145: '| oe' (confidence: 0.45)
+  Entry 146: 'Timing' (confidence: 0.06)
+  Entry 147: 'a...' (confidence: 0.25)
+  Entry 148: '=' (confidence: 0.00)
+  Entry 149: '_ 2.00PM to 4a0PMt |' (confidence: 0.14)
+  Entry 150: '|, a' (confidence: 0.42)
+  Entry 151: 'Emm |' (confidence: 0.28)
+  Entry 152: '2.00PM 10 4.00PM' (confidence: 0.34)
+  Entry 153: 'ar —' (confidence: 0.33)
+  Entry 154: '-—-7' (confidence: 0.00)
+  Entry 155: 'sare' (confidence: 0.17)
+  Entry 156: 'NNN' (confidence: 0.00)
+  Entry 157: 'i =F' (confidence: 0.37)
+  Entry 158: '2.00PM 0 000M' (confidence: 0.07)
+  Entry 159: 'a in' (confidence: 0.18)
+  Entry 160: 'Foam' (confidence: 0.10)
+  Entry 161: '2.00PM 16 4.00RM' (confidence: 0.09)
+  Entry 162: 'i —iae' (confidence: 0.10)
+  Entry 163: 'ne' (confidence: 0.25)
+  Entry 164: '2.00PM to 00RM' (confidence: 0.20)
+  Entry 165: '[oe' (confidence: 0.29)
+  Entry 166: 'a' (confidence: 0.31)
+  Entry 167: '2.00PM 500M' (confidence: 0.01)
+  Entry 168: 'Ren —~ne' (confidence: 0.13)
+  Entry 169: '=' (confidence: 0.35)
+  Entry 170: '-2OMPMto 00PM' (confidence: 0.10)
+  Entry 171: '—— —' (confidence: 0.00)
+  Entry 172: '———' (confidence: 0.50)
+  Entry 173: 're' (confidence: 0.32)
+  Entry 174: 'timing' (confidence: 0.24)
+  Entry 175: 'a' (confidence: 0.40)
+  Entry 176: '=,' (confidence: 0.51)
+  Entry 177: '00M snes' (confidence: 0.00)
+  Entry 178: '| “ae' (confidence: 0.67)
+  Entry 179: '[---}' (confidence: 0.00)
+  Entry 180: 'ssn' (confidence: 0.41)
+  Entry 181: 'ewe' (confidence: 0.29)
+  Entry 182: '==' (confidence: 0.45)
+  Entry 183: '-' (confidence: 0.00)
+  Entry 184: 'Timing' (confidence: 0.02)
+  Entry 185: 'a...' (confidence: 0.16)
+  Entry 186: 'ea' (confidence: 0.28)
+  Entry 187: 'tases' (confidence: 0.00)
+  Entry 188: 'Lomeer~"pel' (confidence: 0.00)
+  Entry 189: '—' (confidence: 0.18)
+  Entry 190: 'ones sors' (confidence: 0.04)
+  Entry 191: '_' (confidence: 0.37)
+  Entry 192: '——-]' (confidence: 0.00)
+  Entry 193: 'torsos' (confidence: 0.35)
+  Entry 194: '“eee' (confidence: 0.20)
+  Entry 195: '—' (confidence: 0.73)
+  Entry 196: '00st sor' (confidence: 0.27)
+  Entry 197: 'a.' (confidence: 0.00)
+  Entry 198: 'es' (confidence: 0.27)
+  Entry 199: 'eat)' (confidence: 0.33)
+  Entry 200: 'ae' (confidence: 0.38)
+  Entry 201: '___ Mechanics of Composite Materials (25EMEE401)_—' (confidence: 0.46)
+  Entry 202: '___ Design of Automotive Power Train (ISEMEE402)_' (confidence: 0.64)
+  Entry 203: 'E—-7' (confidence: 0.00)
+  Entry 204: '___ Metrology and Quality Engineering (23EMEC304)__—' (confidence: 0.66)
+  Entry 205: 'Se' (confidence: 0.24)
+  Entry 206: 'F—-f' (confidence: 0.00)
+  Entry 207: 'anaianiiaaiind "> ppieomeemaeamen' (confidence: 0.02)
+  Entry 208: 'es' (confidence: 0.30)
+  Entry 209: 'i. <a' (confidence: 0.25)
+  Entry 210: 'ee' (confidence: 0.37)
+  Entry 211: 'ee' (confidence: 0.31)
+  Entry 212: 'Ll' (confidence: 0.11)
+  Entry 213: 'a' (confidence: 0.23)
+  Entry 214: '}---]' (confidence: 0.28)
+  Entry 215: '_____ IC Engines (25EMEC401) (2.00PM to 4.00PM)' (confidence: 0.52)
+  Entry 216: 'Engines ((9EMECHO)' (confidence: 0.16)
+  Entry 217: '=' (confidence: 0.43)
+  Entry 218: '___ Computational Heat Transfer and Fluid Flow (ISEMEE407)' (confidence: 0.75)
+  Entry 219: 'VAC Systems (24EMEF405) SOS' (confidence: 0.29)
+  Entry 220: '' (confidence: 0.00)
+  Entry 221: 'Operations Research 24EMEE401)' (confidence: 0.32)
+  Entry 222: '____ Supply Chain Management (ISEMEE406)' (confidence: 0.77)
+  Entry 223: '[RSE es ee cme' (confidence: 0.12)
+  Entry 224: '___ Modern Trends in Manufacturing (ISEMEESI7)_—' (confidence: 0.58)
+  Entry 225: '______ Operations Management (ISEMEE405)' (confidence: 0.55)
+  Entry 226: 'ea' (confidence: 0.42)
+  Entry 227: 'eh' (confidence: 0.37)
+  Entry 228: 'expen id' (confidence: 0.03)
+  Entry 229: 'i--3' (confidence: 0.01)
+  Entry 230: '__ Cloud Computing @4EBCC301)—' (confidence: 0.50)
+  Entry 231: 'Cloud Computing @2EBCC301)_—' (confidence: 0.38)
+  Entry 232: '| ae' (confidence: 0.51)
+  Entry 233: '___Advanced JAVA Programming (24EBCC302)__|' (confidence: 0.57)
+  Entry 234: '___Advanced JAVA Programming (22EBCC302)' (confidence: 0.60)
+  Entry 235: '—' (confidence: 0.50)
+  Entry 236: '____ Machine Learning Q4EBCC303)' (confidence: 0.44)
+  Entry 237: '_ Object-Oriented Programming in C++ 22EBCC105) _' (confidence: 0.78)
+  Entry 238: '5-3' (confidence: 0.00)
+  Entry 239: 'i — 2' (confidence: 0.24)
+  Entry 240: '——' (confidence: 0.24)
+  Entry 241: 'ree' (confidence: 0.33)
+  Entry 242: 'Fed' (confidence: 0.10)
+  Entry 243: 'FF' (confidence: 0.33)
+  Entry 244: 'amet' (confidence: 0.14)
+  Entry 245: '—' (confidence: 0.40)
+  Entry 246: 'anes' (confidence: 0.09)
+  Entry 247: '—' (confidence: 0.62)
+  Entry 248: 'ns —— all' (confidence: 0.43)
+  Entry 249: 'f=' (confidence: 0.00)
+  Entry 250: 'ier’' (confidence: 0.00)
+  Entry 251: '{J' (confidence: 0.06)
+  Entry 252: '___ Strategie Business Leadership (23MBCE301)____' (confidence: 0.60)
+  Entry 253: '___ Strategie Business Leader (23MBCE302)_' (confidence: 0.62)
+  Entry 254: 'es' (confidence: 0.40)
+  Entry 255: '|___ Strategic Financial Reporting (23MBCE303)_——_' (confidence: 0.45)
+  Entry 256: '___ Strategic Business Reporting 23MBCE304)___' (confidence: 0.59)
+  Entry 257: '—' (confidence: 0.61)
+  Entry 258: '___ Modern Performance Management (23MBCE305)' (confidence: 0.61)
+  Entry 259: '___ Advanced Performance Management (23MBCE306)_|' (confidence: 0.45)
+  Entry 260: '' (confidence: 0.00)
+  Entry 261: 'ameter dy' (confidence: 0.27)
+  Entry 262: '[J' (confidence: 0.10)
+  Entry 263: 'na.' (confidence: 0.00)
+  Entry 264: 'Fo' (confidence: 0.30)
+  Entry 265: 'i.” il' (confidence: 0.23)
+  Entry 266: 'L.-4' (confidence: 0.00)
+  Entry 267: '|' (confidence: 0.11)
+  Entry 268: 'fog' (confidence: 0.25)
+  Entry 269: 'a al' (confidence: 0.35)
+  Entry 270: '—' (confidence: 0.14)
+  Entry 271: '__HR Planning and Talent Acquisition (23MBAE31I1)' (confidence: 0.74)
+  Entry 272: '__ Sales and Distribution Management (23MBAE321)___' (confidence: 0.74)
+  Entry 273: 'Security Analysis and Portfolio Management (23MBAE331)' (confidence: 0.70)
+  Entry 274: 'a' (confidence: 0.00)
+  Entry 275: '___Industrial and Labour Law 23MBAE312)_—' (confidence: 0.58)
+  Entry 276: '__Integrated Marketing Communication (23MBAE322) _' (confidence: 0.57)
+  Entry 277: '____ Advanced Financial Management (24MBAE341)____' (confidence: 0.38)
+  Entry 278: 'F-F' (confidence: 0.00)
+  Entry 279: 'eet' (confidence: 0.00)
+  Entry 280: '[--2' (confidence: 0.00)
+  Entry 281: 'i ———' (confidence: 0.15)
+  Entry 282: 'Cc' (confidence: 0.48)
+  Entry 283: 'aie' (confidence: 0.18)
+  Entry 284: '=' (confidence: 0.78)
+  Entry 285: 'Steet' (confidence: 0.26)
+  Entry 286: 'oe' (confidence: 0.39)
+  Entry 287: '_——' (confidence: 0.65)
+  Entry 288: 'fee,' (confidence: 0.31)
+  Entry 289: 'a —-' (confidence: 0.00)
+  Entry 290: 'r-7' (confidence: 0.00)
+  Entry 291: 'emote)' (confidence: 0.15)
+  Entry 292: 'i}' (confidence: 0.00)
+  Entry 293: 'an' (confidence: 0.23)
+  Entry 294: 'Po ]' (confidence: 0.00)
+  Entry 295: 'i. =' (confidence: 0.28)
+  Entry 296: 'F-—-}' (confidence: 0.01)
+  Entry 297: 'NNN eas' (confidence: 0.25)
+  Entry 298: '[=]' (confidence: 0.00)
+  Entry 299: '_— See' (confidence: 0.41)
+  Entry 300: 'C4' (confidence: 0.18)
+  Entry 301: 'i. —' (confidence: 0.09)
+  Entry 302: '[~~' (confidence: 0.00)
+  Entry 303: '_' (confidence: 0.26)
+  Entry 304: '——' (confidence: 0.46)
+  Entry 305: 'Oe:' (confidence: 0.17)
+  Entry 306: ' eometnnetnt)' (confidence: 0.00)
+  Entry 307: '—' (confidence: 0.58)
+  Entry 308: '..— Jie' (confidence: 0.15)
+  Entry 309: 'ee' (confidence: 0.51)
+  Entry 310: 'i' (confidence: 0.00)
+  Entry 311: '[---}' (confidence: 0.00)
+  Entry 312: 'i' (confidence: 0.00)
+  Entry 313: '[--}' (confidence: 0.00)
+  Entry 314: 'eee' (confidence: 0.42)
+
+ERROR LIST
+Total entries with errors: 126
+
+Entry 1: Automation and Robotics
+  Date: 25/11/2025, Code: 24EARC401
+  Subject: Industrial Data Networks
+    date: extracted='(missing)', expected='25/11/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EARC401'
+    name: extracted='(missing)', expected='Industrial Data Networks'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 2: Automation and Robotics
+  Date: 27/11/2025, Code: 17EARE401
+  Subject: Mobile Robotics & Perception
+    date: extracted='(missing)', expected='27/11/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='17EARE401'
+    name: extracted='(missing)', expected='Mobile Robotics & Perception'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 3: Automation and Robotics
+  Date: 29/11/2025, Code: 15EHSA401
+  Subject: Constitution of India, Professional Ethics and Environmental Studies
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EHSA401'
+    name: extracted='(missing)', expected='Constitution of India, Professional Ethics and Environmental Studies'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 4: Automation and Robotics
+  Date: 02/12/2025, Code: 17EARE402
+  Subject: Design of Automatic Machinery
+    date: extracted='(missing)', expected='02/12/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='17EARE402'
+    name: extracted='(missing)', expected='Design of Automatic Machinery'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 5: Automation and Robotics
+  Date: 04/12/2025, Code: 23EARE403
+  Subject: Industrial Internet of Things
+    date: extracted='(missing)', expected='04/12/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23EARE403'
+    name: extracted='(missing)', expected='Industrial Internet of Things'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 6: Biotechnology
+  Date: 24/11/2025, Code: 25EBTC401
+  Subject: Downstream Processing Technology
+    date: extracted='(missing)', expected='24/11/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EBTC401'
+    name: extracted='(missing)', expected='Downstream Processing Technology'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 7: Biotechnology
+  Date: 26/11/2025, Code: 24EBTE406
+  Subject: Food Processing Technology
+    date: extracted='(missing)', expected='26/11/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EBTE406'
+    name: extracted='(missing)', expected='Food Processing Technology'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 8: Biotechnology
+  Date: 29/11/2025, Code: 15EHSA401
+  Subject: Constitution of India, Professional Ethics and Environmental Studies
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EHSA401'
+    name: extracted='(missing)', expected='Constitution of India, Professional Ethics and Environmental Studies'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 9: Biotechnology
+  Date: 01/12/2025, Code: 24EBTC402
+  Subject: Bioprocess Equipment Design
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EBTC402'
+    name: extracted='(missing)', expected='Bioprocess Equipment Design'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 10: Biotechnology
+  Date: 03/12/2025, Code: 22EBTE401
+  Subject: Environmental Biotechnology
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22EBTE401'
+    name: extracted='(missing)', expected='Environmental Biotechnology'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 11: Biotechnology
+  Date: 05/12/2025, Code: 24EBTE404
+  Subject: Biopharmaceuticals
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EBTE404'
+    name: extracted='(missing)', expected='Biopharmaceuticals'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 12: Computer Science and Engineering
+  Date: 25/11/2025, Code: 24ECSC404
+  Subject: Big Data Analytics
+    date: extracted='(missing)', expected='25/11/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24ECSC404'
+    name: extracted='(missing)', expected='Big Data Analytics'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 13: Computer Science and Engineering
+  Date: 26/11/2025, Code: 23ECSC305
+  Subject: Cloud Computing
+    date: extracted='(missing)', expected='26/11/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23ECSC305'
+    name: extracted='(missing)', expected='Cloud Computing'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 14: Computer Science and Engineering
+  Date: 26/11/2025, Code: 23ECSC303
+  Subject: Computer Networks-2
+    date: extracted='(missing)', expected='26/11/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23ECSC303'
+    name: extracted='(missing)', expected='Computer Networks-2'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 15: Computer Science and Engineering
+  Date: 27/11/2025, Code: 24ECSC403
+  Subject: Cryptography and Network Security
+    date: extracted='(missing)', expected='27/11/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24ECSC403'
+    name: extracted='(missing)', expected='Cryptography and Network Security'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 16: Computer Science and Engineering
+  Date: 29/11/2025, Code: 15EHSA401
+  Subject: Constitution of India, Professional Ethics and Environmental Studies
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EHSA401'
+    name: extracted='(missing)', expected='Constitution of India, Professional Ethics and Environmental Studies'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 17: Computer Science and Engineering
+  Date: 01/12/2025, Code: 18EMAB102
+  Subject: Multivariable Calculus
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='18EMAB102'
+    name: extracted='(missing)', expected='Multivariable Calculus'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 18: Computer Science and Engineering
+  Date: 02/12/2025, Code: 25ECSE466
+  Subject: Agentic AI
+    date: extracted='(missing)', expected='02/12/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25ECSE466'
+    name: extracted='(missing)', expected='Agentic AI'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 19: Computer Science and Engineering
+  Date: 03/12/2025, Code: 20EMAB209
+  Subject: Applied Statistics with R
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='20EMAB209'
+    name: extracted='(missing)', expected='Applied Statistics with R'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 20: Computer Science and Engineering
+  Date: 03/12/2025, Code: 15EMAB243
+  Subject: Vector Calculus and Linear Algebra
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EMAB243'
+    name: extracted='(missing)', expected='Vector Calculus and Linear Algebra'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 21: Computer Science and Engineering
+  Date: 04/12/2025, Code: 22ECSE415
+  Subject: Wireless Communication Networks
+    date: extracted='(missing)', expected='04/12/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22ECSE415'
+    name: extracted='(missing)', expected='Wireless Communication Networks'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 22: Computer Science and Engineering
+  Date: 06/12/2025, Code: 24EECE434
+  Subject: 5G and Software Defined Networking
+    date: extracted='(missing)', expected='06/12/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EECE434'
+    name: extracted='(missing)', expected='5G and Software Defined Networking'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 23: Computer Science and Engineering (Artificial Intelligence)
+  Date: 25/11/2025, Code: 24ECAC404
+  Subject: Big Data Analytics
+    date: extracted='(missing)', expected='25/11/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24ECAC404'
+    name: extracted='(missing)', expected='Big Data Analytics'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 24: Computer Science and Engineering (Artificial Intelligence)
+  Date: 27/11/2025, Code: 24ECAC403
+  Subject: Cryptography and Network Security
+    date: extracted='(missing)', expected='27/11/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24ECAC403'
+    name: extracted='(missing)', expected='Cryptography and Network Security'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 25: Computer Science and Engineering (Artificial Intelligence)
+  Date: 29/11/2025, Code: 15EHSA401
+  Subject: Constitution of India, Professional Ethics and Environmental Studies
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EHSA401'
+    name: extracted='(missing)', expected='Constitution of India, Professional Ethics and Environmental Studies'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 26: Computer Science and Engineering (Artificial Intelligence)
+  Date: 02/12/2025, Code: 25ECAE426
+  Subject: Agentic AI
+    date: extracted='(missing)', expected='02/12/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25ECAE426'
+    name: extracted='(missing)', expected='Agentic AI'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 27: Computer Science and Engineering (Artificial Intelligence)
+  Date: 04/12/2025, Code: 22ECSE415
+  Subject: Wireless Communication Networks
+    date: extracted='(missing)', expected='04/12/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22ECSE415'
+    name: extracted='(missing)', expected='Wireless Communication Networks'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 28: Civil Engineering
+  Date: 25/11/2025, Code: 24ECVC401
+  Subject: Pre-Stressed Concrete
+    date: extracted='(missing)', expected='25/11/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24ECVC401'
+    name: extracted='(missing)', expected='Pre-Stressed Concrete'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 29: Civil Engineering
+  Date: 27/11/2025, Code: 15ECVC307
+  Subject: Estimation and Costing
+    date: extracted='(missing)', expected='27/11/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15ECVC307'
+    name: extracted='(missing)', expected='Estimation and Costing'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 30: Civil Engineering
+  Date: 29/11/2025, Code: 15EHSA401
+  Subject: Constitution of India, Professional Ethics and Environmental Studies
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EHSA401'
+    name: extracted='(missing)', expected='Constitution of India, Professional Ethics and Environmental Studies'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 31: Civil Engineering
+  Date: 01/12/2025, Code: 18EMAB102
+  Subject: Multivariable Calculus
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='18EMAB102'
+    name: extracted='(missing)', expected='Multivariable Calculus'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 32: Civil Engineering
+  Date: 02/12/2025, Code: 18ECVE401
+  Subject: Construction Methods
+    date: extracted='(missing)', expected='02/12/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='18ECVE401'
+    name: extracted='(missing)', expected='Construction Methods'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 33: Civil Engineering
+  Date: 04/12/2025, Code: 22ECVE401
+  Subject: Advanced Project Management
+    date: extracted='(missing)', expected='04/12/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22ECVE401'
+    name: extracted='(missing)', expected='Advanced Project Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 34: Civil Engineering
+  Date: 05/12/2025, Code: 15EMAB241
+  Subject: Vector Calculus and Differential Equations
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EMAB241'
+    name: extracted='(missing)', expected='Vector Calculus and Differential Equations'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 35: Civil Engineering
+  Date: 05/12/2025, Code: 15ECVC204
+  Subject: Environmental Engineering
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15ECVC204'
+    name: extracted='(missing)', expected='Environmental Engineering'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 36: Civil Engineering
+  Date: 06/12/2025, Code: 15ECVE409
+  Subject: Air Pollution
+    date: extracted='(missing)', expected='06/12/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15ECVE409'
+    name: extracted='(missing)', expected='Air Pollution'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 37: Civil Engineering
+  Date: 08/12/2025, Code: 15ECVE407
+  Subject: Solid Waste Management
+    date: extracted='(missing)', expected='08/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15ECVE407'
+    name: extracted='(missing)', expected='Solid Waste Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 38: Civil Engineering
+  Date: 10/12/2025, Code: 15ECVE402
+  Subject: Advanced RCC
+    date: extracted='(missing)', expected='10/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15ECVE402'
+    name: extracted='(missing)', expected='Advanced RCC'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 39: Civil Engineering
+  Date: 12/12/2025, Code: 15ECVE401
+  Subject: Design of Sub-structures
+    date: extracted='(missing)', expected='12/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15ECVE401'
+    name: extracted='(missing)', expected='Design of Sub-structures'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 40: Electronics and Communication Engineering
+  Date: 24/11/2025, Code: 25EECC403
+  Subject: Wireless and Mobile Networks
+    date: extracted='(missing)', expected='24/11/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EECC403'
+    name: extracted='(missing)', expected='Wireless and Mobile Networks'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 41: Electronics and Communication Engineering
+  Date: 24/11/2025, Code: 24EECC403
+  Subject: Wireless and Mobile Networks
+    date: extracted='(missing)', expected='24/11/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EECC403'
+    name: extracted='(missing)', expected='Wireless and Mobile Networks'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 42: Electronics and Communication Engineering
+  Date: 25/11/2025, Code: 22EECC305
+  Subject: Automotive Electronics
+    date: extracted='(missing)', expected='25/11/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22EECC305'
+    name: extracted='(missing)', expected='Automotive Electronics'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 43: Electronics and Communication Engineering
+  Date: 26/11/2025, Code: 25EECE421
+  Subject: OOPS using C ++
+    date: extracted='(missing)', expected='26/11/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EECE421'
+    name: extracted='(missing)', expected='OOPS using C ++'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 44: Electronics and Communication Engineering
+  Date: 27/11/2025, Code: 21EECC209
+  Subject: Electromagnetic Fields & Waves
+    date: extracted='(missing)', expected='27/11/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='21EECC209'
+    name: extracted='(missing)', expected='Electromagnetic Fields & Waves'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 45: Electronics and Communication Engineering
+  Date: 29/11/2025, Code: 15EHSA401
+  Subject: Constitution of India, Professional Ethics and Environmental Studies
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EHSA401'
+    name: extracted='(missing)', expected='Constitution of India, Professional Ethics and Environmental Studies'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 46: Electronics and Communication Engineering
+  Date: 01/12/2025, Code: 25EECE406
+  Subject: AUTOSAR
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EECE406'
+    name: extracted='(missing)', expected='AUTOSAR'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 47: Electronics and Communication Engineering
+  Date: 02/12/2025, Code: 23EECC306
+  Subject: Computer Communication Networks I
+    date: extracted='(missing)', expected='02/12/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23EECC306'
+    name: extracted='(missing)', expected='Computer Communication Networks I'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 48: Electronics and Communication Engineering
+  Date: 03/12/2025, Code: 25EECE438
+  Subject: Agentic AI
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EECE438'
+    name: extracted='(missing)', expected='Agentic AI'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 49: Electronics and Communication Engineering
+  Date: 05/12/2025, Code: 24EECE432
+  Subject: Wireless & Mobile Communication
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EECE432'
+    name: extracted='(missing)', expected='Wireless & Mobile Communication'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 50: Electronics and Communication Engineering
+  Date: 06/12/2025, Code: 24EECE434
+  Subject: 5G and Software Defined Networking
+    date: extracted='(missing)', expected='06/12/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EECE434'
+    name: extracted='(missing)', expected='5G and Software Defined Networking'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 51: Electronics and Communication Engineering
+  Date: 08/12/2025, Code: 23EECE411
+  Subject: Microwave & Antennas
+    date: extracted='(missing)', expected='08/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23EECE411'
+    name: extracted='(missing)', expected='Microwave & Antennas'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 52: Electronics and Communication Engineering
+  Date: 10/12/2025, Code: 25EECE450
+  Subject: Embedded Linux
+    date: extracted='(missing)', expected='10/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EECE450'
+    name: extracted='(missing)', expected='Embedded Linux'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 53: Electronics and Communication Engineering (Industry Integrated)
+  Date: 24/11/2025, Code: 25EEIC412
+  Subject: Wireless and Mobile Networks
+    date: extracted='(missing)', expected='24/11/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EEIC412'
+    name: extracted='(missing)', expected='Wireless and Mobile Networks'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 54: Electronics and Communication Engineering (Industry Integrated)
+  Date: 26/11/2025, Code: 25EECE421
+  Subject: OOPS using C ++
+    date: extracted='(missing)', expected='26/11/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EECE421'
+    name: extracted='(missing)', expected='OOPS using C ++'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 55: Electronics and Communication Engineering (Industry Integrated)
+  Date: 29/11/2025, Code: 15EHSA401
+  Subject: Constitution of India, Professional Ethics and Environmental Studies
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EHSA401'
+    name: extracted='(missing)', expected='Constitution of India, Professional Ethics and Environmental Studies'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 56: Electronics and Communication Engineering (Industry Integrated)
+  Date: 01/12/2025, Code: 25EECE406
+  Subject: AUTOSAR
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EECE406'
+    name: extracted='(missing)', expected='AUTOSAR'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 57: Electronics and Communication Engineering (Industry Integrated)
+  Date: 03/12/2025, Code: 25EECE438
+  Subject: Agentic AI
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EECE438'
+    name: extracted='(missing)', expected='Agentic AI'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 58: Electronics and Communication Engineering (Industry Integrated)
+  Date: 05/12/2025, Code: 24EECE432
+  Subject: Wireless & Mobile Communication
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EECE432'
+    name: extracted='(missing)', expected='Wireless & Mobile Communication'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 59: Electronics and Communication Engineering (Industry Integrated)
+  Date: 06/12/2025, Code: 24EECE434
+  Subject: 5G and Software Defined Networking
+    date: extracted='(missing)', expected='06/12/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EECE434'
+    name: extracted='(missing)', expected='5G and Software Defined Networking'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 60: Electronics and Communication Engineering (Industry Integrated)
+  Date: 08/12/2025, Code: 23EECE411
+  Subject: Microwave & Antennas
+    date: extracted='(missing)', expected='08/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23EECE411'
+    name: extracted='(missing)', expected='Microwave & Antennas'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 61: Electronics and Communication Engineering (VLSI Design and Technology)
+  Date: 26/11/2025, Code: 25EVTE417
+  Subject: Low Power VLSI Circuits
+    date: extracted='(missing)', expected='26/11/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EVTE417'
+    name: extracted='(missing)', expected='Low Power VLSI Circuits'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 62: Electronics and Communication Engineering (VLSI Design and Technology)
+  Date: 29/11/2025, Code: 15EHSA401
+  Subject: Constitution of India, Professional Ethics and Environmental Studies
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EHSA401'
+    name: extracted='(missing)', expected='Constitution of India, Professional Ethics and Environmental Studies'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 63: Electrical and Electronics Engineering
+  Date: 24/11/2025, Code: 25EEEC401
+  Subject: Power System Modelling Operation & Control
+    date: extracted='(missing)', expected='24/11/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EEEC401'
+    name: extracted='(missing)', expected='Power System Modelling Operation & Control'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 64: Electrical and Electronics Engineering
+  Date: 26/11/2025, Code: 19EEEE401
+  Subject: Flexible AC Transmission Systems
+    date: extracted='(missing)', expected='26/11/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='19EEEE401'
+    name: extracted='(missing)', expected='Flexible AC Transmission Systems'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 65: Electrical and Electronics Engineering
+  Date: 29/11/2025, Code: 15EHSA401
+  Subject: Constitution of India, Professional Ethics and Environmental Studies
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EHSA401'
+    name: extracted='(missing)', expected='Constitution of India, Professional Ethics and Environmental Studies'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 66: Electrical and Electronics Engineering
+  Date: 01/12/2025, Code: 25EEEE404
+  Subject: AUTOSAR
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EEEE404'
+    name: extracted='(missing)', expected='AUTOSAR'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 67: Electrical and Electronics Engineering
+  Date: 01/12/2025, Code: 25EECE406
+  Subject: AUTOSAR
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EECE406'
+    name: extracted='(missing)', expected='AUTOSAR'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 68: Mechanical Engineering
+  Date: 25/11/2025, Code: 25EMEE401
+  Subject: Mechanics of Composite Materials
+    date: extracted='(missing)', expected='25/11/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EMEE401'
+    name: extracted='(missing)', expected='Mechanics of Composite Materials'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 69: Mechanical Engineering
+  Date: 25/11/2025, Code: 15EMEE402
+  Subject: Design of Automotive Power Train
+    date: extracted='(missing)', expected='25/11/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EMEE402'
+    name: extracted='(missing)', expected='Design of Automotive Power Train'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 70: Mechanical Engineering
+  Date: 27/11/2025, Code: 23EMEC304
+  Subject: Metrology and Quality Engineering
+    date: extracted='(missing)', expected='27/11/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23EMEC304'
+    name: extracted='(missing)', expected='Metrology and Quality Engineering'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 71: Mechanical Engineering
+  Date: 27/11/2025, Code: 25EMEE402
+  Subject: Dynamics & Durability of Vehicles
+    date: extracted='(missing)', expected='27/11/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EMEE402'
+    name: extracted='(missing)', expected='Dynamics & Durability of Vehicles'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 72: Mechanical Engineering
+  Date: 29/11/2025, Code: 15EHSA401
+  Subject: Constitution of India, Professional Ethics and Environmental Studies
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EHSA401'
+    name: extracted='(missing)', expected='Constitution of India, Professional Ethics and Environmental Studies'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 73: Mechanical Engineering
+  Date: 02/12/2025, Code: 24EMEC401
+  Subject: Heat and Mass Transfer
+    date: extracted='(missing)', expected='02/12/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EMEC401'
+    name: extracted='(missing)', expected='Heat and Mass Transfer'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 74: Mechanical Engineering
+  Date: 04/12/2025, Code: 15EMEC301
+  Subject: Fluid Mechanics & Hydraulic Machines
+    date: extracted='(missing)', expected='04/12/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EMEC301'
+    name: extracted='(missing)', expected='Fluid Mechanics & Hydraulic Machines'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 75: Mechanical Engineering
+  Date: 05/12/2025, Code: 16EHSC301
+  Subject: Professional Aptitude and Logical Reasoning
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='16EHSC301'
+    name: extracted='(missing)', expected='Professional Aptitude and Logical Reasoning'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 76: Mechanical Engineering
+  Date: 06/12/2025, Code: 25EMEC401
+  Subject: I C Engines
+    date: extracted='(missing)', expected='06/12/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EMEC401'
+    name: extracted='(missing)', expected='I C Engines'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 77: Mechanical Engineering
+  Date: 06/12/2025, Code: 19EMEC401
+  Subject: IC Engines
+    date: extracted='(missing)', expected='06/12/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='19EMEC401'
+    name: extracted='(missing)', expected='IC Engines'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 78: Mechanical Engineering
+  Date: 08/12/2025, Code: 15EMEE407
+  Subject: Computational Heat Transfer and Fluid Flow
+    date: extracted='(missing)', expected='08/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EMEE407'
+    name: extracted='(missing)', expected='Computational Heat Transfer and Fluid Flow'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 79: Mechanical Engineering
+  Date: 08/12/2025, Code: 24EMEE405
+  Subject: HVAC Systems
+    date: extracted='(missing)', expected='08/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EMEE405'
+    name: extracted='(missing)', expected='HVAC Systems'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 80: Mechanical Engineering
+  Date: 10/12/2025, Code: 24EMEE401
+  Subject: Operations Research
+    date: extracted='(missing)', expected='10/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EMEE401'
+    name: extracted='(missing)', expected='Operations Research'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 81: Mechanical Engineering
+  Date: 10/12/2025, Code: 15EMEE406
+  Subject: Supply Chain Management
+    date: extracted='(missing)', expected='10/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EMEE406'
+    name: extracted='(missing)', expected='Supply Chain Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 82: Mechanical Engineering
+  Date: 10/12/2025, Code: 24EMEE404
+  Subject: Design of Jigs, Fixtures and Press Tools
+    date: extracted='(missing)', expected='10/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EMEE404'
+    name: extracted='(missing)', expected='Design of Jigs, Fixtures and Press Tools'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 83: Mechanical Engineering
+  Date: 10/12/2025, Code: 15EMEE417
+  Subject: Modern Trends in Manufacturing
+    date: extracted='(missing)', expected='10/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EMEE417'
+    name: extracted='(missing)', expected='Modern Trends in Manufacturing'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 84: Mechanical Engineering
+  Date: 10/12/2025, Code: 15EMEE405
+  Subject: Operations Management
+    date: extracted='(missing)', expected='10/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EMEE405'
+    name: extracted='(missing)', expected='Operations Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 85: Bachelor of Computer Applications
+  Date: 01/12/2025, Code: 24EBCC301
+  Subject: Cloud Computing
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EBCC301'
+    name: extracted='(missing)', expected='Cloud Computing'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 86: Bachelor of Computer Applications
+  Date: 01/12/2025, Code: 22EBCC301
+  Subject: Cloud Computing
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22EBCC301'
+    name: extracted='(missing)', expected='Cloud Computing'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 87: Bachelor of Computer Applications
+  Date: 03/12/2025, Code: 24EBCC302
+  Subject: Advanced JAVA Programming
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EBCC302'
+    name: extracted='(missing)', expected='Advanced JAVA Programming'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 88: Bachelor of Computer Applications
+  Date: 03/12/2025, Code: 22EBCC302
+  Subject: Advanced JAVA Programming
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22EBCC302'
+    name: extracted='(missing)', expected='Advanced JAVA Programming'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 89: Bachelor of Computer Applications
+  Date: 05/12/2025, Code: 24EBCC303
+  Subject: Machine Learning
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EBCC303'
+    name: extracted='(missing)', expected='Machine Learning'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 90: Bachelor of Computer Applications
+  Date: 05/12/2025, Code: 22EBCC105
+  Subject: Object-Oriented Programming in C++
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22EBCC105'
+    name: extracted='(missing)', expected='Object-Oriented Programming in C++'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 91: Bachelor of Computer Applications
+  Date: 08/12/2025, Code: 24EBCE301
+  Subject: Cyber Security
+    date: extracted='(missing)', expected='08/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EBCE301'
+    name: extracted='(missing)', expected='Cyber Security'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 92: Bachelor of Computer Applications
+  Date: 10/12/2025, Code: 24EBCC304
+  Subject: Natural Language Processing and Gen AI
+    date: extracted='(missing)', expected='10/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24EBCC304'
+    name: extracted='(missing)', expected='Natural Language Processing and Gen AI'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 93: Bachelor of Commerce
+  Date: 24/11/2025, Code: 23MBCC301
+  Subject: Data and Decisions for Manager
+    date: extracted='(missing)', expected='24/11/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBCC301'
+    name: extracted='(missing)', expected='Data and Decisions for Manager'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 94: Bachelor of Commerce
+  Date: 26/11/2025, Code: 23MBCC302
+  Subject: Company Law and Secretarial Practice
+    date: extracted='(missing)', expected='26/11/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBCC302'
+    name: extracted='(missing)', expected='Company Law and Secretarial Practice'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 95: Bachelor of Commerce
+  Date: 29/11/2025, Code: 23MBCC303
+  Subject: Start up and Entrepreneurship Management
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBCC303'
+    name: extracted='(missing)', expected='Start up and Entrepreneurship Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 96: Bachelor of Commerce
+  Date: 01/12/2025, Code: 23MBCE301
+  Subject: Strategic Business Leadership
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBCE301'
+    name: extracted='(missing)', expected='Strategic Business Leadership'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 97: Bachelor of Commerce
+  Date: 01/12/2025, Code: 23MBCE302
+  Subject: Strategic Business Leader
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBCE302'
+    name: extracted='(missing)', expected='Strategic Business Leader'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 98: Bachelor of Commerce
+  Date: 03/12/2025, Code: 23MBCE303
+  Subject: Strategic Financial Reporting
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBCE303'
+    name: extracted='(missing)', expected='Strategic Financial Reporting'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 99: Bachelor of Commerce
+  Date: 03/12/2025, Code: 23MBCE304
+  Subject: Strategic Business Reporting
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBCE304'
+    name: extracted='(missing)', expected='Strategic Business Reporting'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 100: Bachelor of Commerce
+  Date: 05/12/2025, Code: 23MBCE305
+  Subject: Modern Performance Management
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBCE305'
+    name: extracted='(missing)', expected='Modern Performance Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 101: Bachelor of Commerce
+  Date: 05/12/2025, Code: 23MBCE306
+  Subject: Advanced Performance Management
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBCE306'
+    name: extracted='(missing)', expected='Advanced Performance Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 102: Bachelor of Business Administration
+  Date: 24/11/2025, Code: 21MBAC301
+  Subject: Quality Management
+    date: extracted='(missing)', expected='24/11/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='21MBAC301'
+    name: extracted='(missing)', expected='Quality Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 103: Bachelor of Business Administration
+  Date: 26/11/2025, Code: 21MBAC302
+  Subject: Legal Environment and IPR
+    date: extracted='(missing)', expected='26/11/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='21MBAC302'
+    name: extracted='(missing)', expected='Legal Environment and IPR'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 104: Bachelor of Business Administration
+  Date: 29/11/2025, Code: 25MBAC301
+  Subject: Emerging Technologies in Business
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25MBAC301'
+    name: extracted='(missing)', expected='Emerging Technologies in Business'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 105: Bachelor of Business Administration
+  Date: 01/12/2025, Code: 24MBAC301
+  Subject: Supply Chain Management
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24MBAC301'
+    name: extracted='(missing)', expected='Supply Chain Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 106: Bachelor of Business Administration
+  Date: 03/12/2025, Code: 23MBAE311
+  Subject: HR Planning and Talent Acquisition
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBAE311'
+    name: extracted='(missing)', expected='HR Planning and Talent Acquisition'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 107: Bachelor of Business Administration
+  Date: 03/12/2025, Code: 23MBAE321
+  Subject: Sales and Distribution Management
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBAE321'
+    name: extracted='(missing)', expected='Sales and Distribution Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 108: Bachelor of Business Administration
+  Date: 03/12/2025, Code: 23MBAE331
+  Subject: Security Analysis and Portfolio Management
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBAE331'
+    name: extracted='(missing)', expected='Security Analysis and Portfolio Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 109: Bachelor of Business Administration
+  Date: 05/12/2025, Code: 23MBAE312
+  Subject: Industrial and Labour Law
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBAE312'
+    name: extracted='(missing)', expected='Industrial and Labour Law'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 110: Bachelor of Business Administration
+  Date: 05/12/2025, Code: 23MBAE322
+  Subject: Integrated Marketing Communication
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='23MBAE322'
+    name: extracted='(missing)', expected='Integrated Marketing Communication'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 111: Bachelor of Business Administration
+  Date: 05/12/2025, Code: 24MBAE341
+  Subject: Advanced Financial Management
+    date: extracted='(missing)', expected='05/12/2025'
+    weekday: extracted='(missing)', expected='Friday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24MBAE341'
+    name: extracted='(missing)', expected='Advanced Financial Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 112: Biomedical Engineering
+  Date: 24/11/2025, Code: 22EBMC401
+  Subject: Medical Imaging Systems
+    date: extracted='(missing)', expected='24/11/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22EBMC401'
+    name: extracted='(missing)', expected='Medical Imaging Systems'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 113: Biomedical Engineering
+  Date: 26/11/2025, Code: 22EBME433
+  Subject: Rehabilitation Engineering
+    date: extracted='(missing)', expected='26/11/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22EBME433'
+    name: extracted='(missing)', expected='Rehabilitation Engineering'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 114: Biomedical Engineering
+  Date: 29/11/2025, Code: 15EHSA401
+  Subject: Constitution of India, Professional Ethics and Environmental Studies
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EHSA401'
+    name: extracted='(missing)', expected='Constitution of India, Professional Ethics and Environmental Studies'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 115: Biomedical Engineering
+  Date: 01/12/2025, Code: 22EBME422
+  Subject: Introduction to Deep Learning
+    date: extracted='(missing)', expected='01/12/2025'
+    weekday: extracted='(missing)', expected='Monday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22EBME422'
+    name: extracted='(missing)', expected='Introduction to Deep Learning'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 116: Biomedical Engineering
+  Date: 03/12/2025, Code: 25EBMC402
+  Subject: Generative AI
+    date: extracted='(missing)', expected='03/12/2025'
+    weekday: extracted='(missing)', expected='Wednesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25EBMC402'
+    name: extracted='(missing)', expected='Generative AI'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 117: Chemical Engineering
+  Date: 25/11/2025, Code: 22ECEC401
+  Subject: Process Equipment Design & Drawing
+    date: extracted='(missing)', expected='25/11/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22ECEC401'
+    name: extracted='(missing)', expected='Process Equipment Design & Drawing'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 118: Chemical Engineering
+  Date: 27/11/2025, Code: 22ECEC402
+  Subject: Process Control & IIOT
+    date: extracted='(missing)', expected='27/11/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22ECEC402'
+    name: extracted='(missing)', expected='Process Control & IIOT'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 119: Chemical Engineering
+  Date: 29/11/2025, Code: 15EHSA401
+  Subject: Constitution of India, Professional Ethics and Environmental Studies
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='15EHSA401'
+    name: extracted='(missing)', expected='Constitution of India, Professional Ethics and Environmental Studies'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 120: Chemical Engineering
+  Date: 02/12/2025, Code: 22ECEE403
+  Subject: Instrumental Methods of Analysis
+    date: extracted='(missing)', expected='02/12/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22ECEE403'
+    name: extracted='(missing)', expected='Instrumental Methods of Analysis'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 121: Chemical Engineering
+  Date: 04/12/2025, Code: 22ECEE404
+  Subject: Waste Management
+    date: extracted='(missing)', expected='04/12/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22ECEE404'
+    name: extracted='(missing)', expected='Waste Management'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 122: Chemical Engineering
+  Date: 06/12/2025, Code: 22ECEE405
+  Subject: Petroleum & Petrochemicals Engineering
+    date: extracted='(missing)', expected='06/12/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='22ECEE405'
+    name: extracted='(missing)', expected='Petroleum & Petrochemicals Engineering'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 123: Bachelor of Science in Fashion and Apparel Design
+  Date: 25/11/2025, Code: 25DFDC301
+  Subject: AI in Fashion Design
+    date: extracted='(missing)', expected='25/11/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25DFDC301'
+    name: extracted='(missing)', expected='AI in Fashion Design'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 124: Bachelor of Science in Fashion and Apparel Design
+  Date: 27/11/2025, Code: 24DFDC302
+  Subject: Fashion Sustainability and Innovation
+    date: extracted='(missing)', expected='27/11/2025'
+    weekday: extracted='(missing)', expected='Thursday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='24DFDC302'
+    name: extracted='(missing)', expected='Fashion Sustainability and Innovation'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 125: Bachelor of Science in Fashion and Apparel Design
+  Date: 29/11/2025, Code: 25DFDC302
+  Subject: Fashion Retail Marketing and Merchandising
+    date: extracted='(missing)', expected='29/11/2025'
+    weekday: extracted='(missing)', expected='Saturday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25DFDC302'
+    name: extracted='(missing)', expected='Fashion Retail Marketing and Merchandising'
+    time: extracted='(missing)', expected='14:00'
+
+Entry 126: Bachelor of Science in Fashion and Apparel Design
+  Date: 02/12/2025, Code: 25DFDC303
+  Subject: Entrepreneurship Development
+    date: extracted='(missing)', expected='02/12/2025'
+    weekday: extracted='(missing)', expected='Tuesday' [WEEKDAY ALERT]
+    code: extracted='(missing)', expected='25DFDC303'
+    name: extracted='(missing)', expected='Entrepreneurship Development'
+    time: extracted='(missing)', expected='14:00'
+

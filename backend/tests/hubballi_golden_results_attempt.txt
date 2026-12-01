@@ -1,0 +1,690 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\umarf\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: C:\Users\umarf\OneDrive\Desktop\exam-system-phase10D\exam-system\backend
+configfile: pyproject.toml
+plugins: anyio-4.15.1, hypothesis-6.170.12, langsmith-0.14.0, cov-7.1.0
+collecting ... collected 1 item
+
+tests/test_ocr_v2.py::test_hubballi_golden_fixture 
+[tests] database dialect: sqlite
+FAILED
+
+================================== FAILURES ===================================
+________________________ test_hubballi_golden_fixture _________________________
+
+pdf_path = 'C:\\Users\\umarf\\AppData\\Local\\Temp\\tmpy70wd04l', userpw = None
+ownerpw = None, poppler_path = None, rawdates = False, timeout = None
+first_page = None, last_page = None
+
+    def pdfinfo_from_path(
+        pdf_path: str,
+        userpw: str = None,
+        ownerpw: str = None,
+        poppler_path: str = None,
+        rawdates: bool = False,
+        timeout: int = None,
+        first_page: int = None,
+        last_page: int = None,
+    ) -> Dict:
+        """Function wrapping poppler's pdfinfo utility and returns the result as a dictionary.
+    
+        :param pdf_path: Path to the PDF that you want to convert
+        :type pdf_path: str
+        :param userpw: PDF's password, defaults to None
+        :type userpw: str, optional
+        :param ownerpw: PDF's owner password, defaults to None
+        :type ownerpw: str, optional
+        :param poppler_path: Path to look for poppler binaries, defaults to None
+        :type poppler_path: Union[str, PurePath], optional
+        :param rawdates: Return the undecoded data strings, defaults to False
+        :type rawdates: bool, optional
+        :param timeout: Raise PDFPopplerTimeoutError after the given time, defaults to None
+        :type timeout: int, optional
+        :param first_page: First page to process, defaults to None
+        :type first_page: int, optional
+        :param last_page: Last page to process before stopping, defaults to None
+        :type last_page: int, optional
+        :raises PDFPopplerTimeoutError: Raised after the timeout for the image processing is exceeded
+        :raises PDFInfoNotInstalledError: Raised if pdfinfo is not installed
+        :raises PDFPageCountError: Raised if the output could not be parsed
+        :return: Dictionary containing various information on the PDF
+        :rtype: Dict
+        """
+        try:
+            command = [_get_command_path("pdfinfo", poppler_path), pdf_path]
+    
+            if userpw is not None:
+                command.extend(["-upw", userpw])
+    
+            if ownerpw is not None:
+                command.extend(["-opw", ownerpw])
+    
+            if rawdates:
+                command.extend(["-rawdates"])
+    
+            if first_page:
+                command.extend(["-f", str(first_page)])
+    
+            if last_page:
+                command.extend(["-l", str(last_page)])
+    
+            # Add poppler path to LD_LIBRARY_PATH
+            env = os.environ.copy()
+            if poppler_path is not None:
+                env["LD_LIBRARY_PATH"] = poppler_path + ":" + env.get("LD_LIBRARY_PATH", "")
+>           proc = Popen(command, env=env, stdout=PIPE, stderr=PIPE)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+C:\Users\umarf\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pdf2image\pdf2image.py:581: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['pdfinfo.exe', 'C:\\Users\\umarf\\AppData\\L...>
+args = 'pdfinfo.exe C:\\Users\\umarf\\AppData\\Local\\Temp\\tmpy70wd04l'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = None
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\umarf\\AppData\\Roaming', 'CHROME_CRASHPAD_PIPE_NAME': '\\\\.\\pipe\\crashpad_31840_LUINLENRXOIMIHRT', 'COMPUTERNAME': 'UMAR_FARAZ', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x00000185250C5D30>
+creationflags = 0, shell = False, p2cread = Handle(1400), p2cwrite = -1
+c2pread = 7, c2pwrite = Handle(1464), errread = 8, errwrite = Handle(1476)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py:1554: FileNotFoundError
+
+During handling of the above exception, another exception occurred:
+
+self = <app.modules.timetable.ocr.OcrV2Engine object at 0x00000185250C5BE0>
+data = b'%PDF-1.6\r%\xe2\xe3\xcf\xd3\r\n50 0 obj\r<</Linearized 1/L 1219554/O 52/E 51197/N 17/T 1218434/H [ 416 170]>>\rendob...<</Size 50/ID[<C0140601F42BAD449CD58CE4FF77A9FD><C0140601F42BAD449CD58CE4FF77A9FD>]>>\r\nstartxref\r\n116\r\n%%EOF\r\n'
+
+    def extract(self, data: bytes) -> list[dict[str, Any]]:
+        """Render PDF, preprocess, detect grid, extract cells per-cell.
+        Fallback to TesseractOcrEngine line-level if grid detection fails.
+    
+        Fix 10: Skip page 1 (circular) in Hubballi PDF without error
+    
+        Return list of {text, confidence, cell_position, word_confidences}.
+        """
+        try:
+>           images = convert_from_bytes(data, dpi=self.dpi)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+app\modules\timetable\ocr.py:607: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Users\umarf\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pdf2image\pdf2image.py:359: in convert_from_bytes
+    return convert_from_path(
+C:\Users\umarf\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pdf2image\pdf2image.py:127: in convert_from_path
+    page_count = pdfinfo_from_path(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+pdf_path = 'C:\\Users\\umarf\\AppData\\Local\\Temp\\tmpy70wd04l', userpw = None
+ownerpw = None, poppler_path = None, rawdates = False, timeout = None
+first_page = None, last_page = None
+
+    def pdfinfo_from_path(
+        pdf_path: str,
+        userpw: str = None,
+        ownerpw: str = None,
+        poppler_path: str = None,
+        rawdates: bool = False,
+        timeout: int = None,
+        first_page: int = None,
+        last_page: int = None,
+    ) -> Dict:
+        """Function wrapping poppler's pdfinfo utility and returns the result as a dictionary.
+    
+        :param pdf_path: Path to the PDF that you want to convert
+        :type pdf_path: str
+        :param userpw: PDF's password, defaults to None
+        :type userpw: str, optional
+        :param ownerpw: PDF's owner password, defaults to None
+        :type ownerpw: str, optional
+        :param poppler_path: Path to look for poppler binaries, defaults to None
+        :type poppler_path: Union[str, PurePath], optional
+        :param rawdates: Return the undecoded data strings, defaults to False
+        :type rawdates: bool, optional
+        :param timeout: Raise PDFPopplerTimeoutError after the given time, defaults to None
+        :type timeout: int, optional
+        :param first_page: First page to process, defaults to None
+        :type first_page: int, optional
+        :param last_page: Last page to process before stopping, defaults to None
+        :type last_page: int, optional
+        :raises PDFPopplerTimeoutError: Raised after the timeout for the image processing is exceeded
+        :raises PDFInfoNotInstalledError: Raised if pdfinfo is not installed
+        :raises PDFPageCountError: Raised if the output could not be parsed
+        :return: Dictionary containing various information on the PDF
+        :rtype: Dict
+        """
+        try:
+            command = [_get_command_path("pdfinfo", poppler_path), pdf_path]
+    
+            if userpw is not None:
+                command.extend(["-upw", userpw])
+    
+            if ownerpw is not None:
+                command.extend(["-opw", ownerpw])
+    
+            if rawdates:
+                command.extend(["-rawdates"])
+    
+            if first_page:
+                command.extend(["-f", str(first_page)])
+    
+            if last_page:
+                command.extend(["-l", str(last_page)])
+    
+            # Add poppler path to LD_LIBRARY_PATH
+            env = os.environ.copy()
+            if poppler_path is not None:
+                env["LD_LIBRARY_PATH"] = poppler_path + ":" + env.get("LD_LIBRARY_PATH", "")
+            proc = Popen(command, env=env, stdout=PIPE, stderr=PIPE)
+    
+            try:
+                out, err = proc.communicate(timeout=timeout)
+            except TimeoutExpired:
+                proc.kill()
+                outs, errs = proc.communicate()
+                raise PDFPopplerTimeoutError("Run poppler poppler timeout.")
+    
+            d = {}
+            for field in out.decode("utf8", "ignore").split("\n"):
+                sf = field.split(":")
+                key, value = sf[0], ":".join(sf[1:])
+                if key != "":
+                    d[key] = (
+                        int(value.strip())
+                        if key in PDFINFO_CONVERT_TO_INT
+                        else value.strip()
+                    )
+    
+            if "Pages" not in d:
+                raise ValueError
+    
+            return d
+    
+        except OSError:
+>           raise PDFInfoNotInstalledError(
+                "Unable to get page count. Is poppler installed and in PATH?"
+            )
+E           pdf2image.exceptions.PDFInfoNotInstalledError: Unable to get page count. Is poppler installed and in PATH?
+
+C:\Users\umarf\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pdf2image\pdf2image.py:607: PDFInfoNotInstalledError
+
+During handling of the above exception, another exception occurred:
+
+pdf_path = 'C:\\Users\\umarf\\AppData\\Local\\Temp\\tmpy8xvhf_8', userpw = None
+ownerpw = None, poppler_path = None, rawdates = False, timeout = None
+first_page = None, last_page = None
+
+    def pdfinfo_from_path(
+        pdf_path: str,
+        userpw: str = None,
+        ownerpw: str = None,
+        poppler_path: str = None,
+        rawdates: bool = False,
+        timeout: int = None,
+        first_page: int = None,
+        last_page: int = None,
+    ) -> Dict:
+        """Function wrapping poppler's pdfinfo utility and returns the result as a dictionary.
+    
+        :param pdf_path: Path to the PDF that you want to convert
+        :type pdf_path: str
+        :param userpw: PDF's password, defaults to None
+        :type userpw: str, optional
+        :param ownerpw: PDF's owner password, defaults to None
+        :type ownerpw: str, optional
+        :param poppler_path: Path to look for poppler binaries, defaults to None
+        :type poppler_path: Union[str, PurePath], optional
+        :param rawdates: Return the undecoded data strings, defaults to False
+        :type rawdates: bool, optional
+        :param timeout: Raise PDFPopplerTimeoutError after the given time, defaults to None
+        :type timeout: int, optional
+        :param first_page: First page to process, defaults to None
+        :type first_page: int, optional
+        :param last_page: Last page to process before stopping, defaults to None
+        :type last_page: int, optional
+        :raises PDFPopplerTimeoutError: Raised after the timeout for the image processing is exceeded
+        :raises PDFInfoNotInstalledError: Raised if pdfinfo is not installed
+        :raises PDFPageCountError: Raised if the output could not be parsed
+        :return: Dictionary containing various information on the PDF
+        :rtype: Dict
+        """
+        try:
+            command = [_get_command_path("pdfinfo", poppler_path), pdf_path]
+    
+            if userpw is not None:
+                command.extend(["-upw", userpw])
+    
+            if ownerpw is not None:
+                command.extend(["-opw", ownerpw])
+    
+            if rawdates:
+                command.extend(["-rawdates"])
+    
+            if first_page:
+                command.extend(["-f", str(first_page)])
+    
+            if last_page:
+                command.extend(["-l", str(last_page)])
+    
+            # Add poppler path to LD_LIBRARY_PATH
+            env = os.environ.copy()
+            if poppler_path is not None:
+                env["LD_LIBRARY_PATH"] = poppler_path + ":" + env.get("LD_LIBRARY_PATH", "")
+>           proc = Popen(command, env=env, stdout=PIPE, stderr=PIPE)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+C:\Users\umarf\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pdf2image\pdf2image.py:581: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['pdfinfo.exe', 'C:\\Users\\umarf\\AppData\\L...>
+args = 'pdfinfo.exe C:\\Users\\umarf\\AppData\\Local\\Temp\\tmpy8xvhf_8'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = None
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\umarf\\AppData\\Roaming', 'CHROME_CRASHPAD_PIPE_NAME': '\\\\.\\pipe\\crashpad_31840_LUINLENRXOIMIHRT', 'COMPUTERNAME': 'UMAR_FARAZ', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000018523FEBED0>
+creationflags = 0, shell = False, p2cread = Handle(1420), p2cwrite = -1
+c2pread = 7, c2pwrite = Handle(1356), errread = 8, errwrite = Handle(1436)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py:1554: FileNotFoundError
+
+During handling of the above exception, another exception occurred:
+
+    def test_hubballi_golden_fixture() -> None:
+        """Validate OcrV2Engine on real Hubballi ESA timetable PDF (17 pages, Phase 12A gate test).
+    
+        Loads:
+        - PDF: tests/fixtures/hubballi_esa_nov2025.pdf (pages 2-17, page 1 is circular)
+        - Ground truth: tests/fixtures/hubballi_expected.csv
+    
+        Tests:
+        - Page skip: page 1 (circular) is skipped without error
+        - Grid detection: all 16 department pages detect cells successfully
+        - Per-cell OCR: extracts text with Tesseract confidence 0-1
+        - Date parsing: matches DD/MM/YYYY format from ground truth
+        - Code validation: all codes match \\d{2}[A-Z]{4}\\d{3} pattern
+        - Session detection: all entries are Afternoon (bare "Noon" maps to Afternoon)
+        - Time parsing: all entries are 2.00 PM to {4.00 or 5.00} PM
+        - Weekday cross-check: validate extracted weekday against date
+        - Per-field accuracy: report accuracy for date, code, subject, time, session
+        - Per-department accuracy: break down accuracy by department
+        - Accuracy threshold: assert overall >= 85% (Phase 12B readiness)
+        - Flagging: identify and report entries with < 70% accuracy
+    
+        Ground truth CSV columns:
+        page, department, semester, date, weekday, code, subject_name, start_time, end_time, session, verify, notes
+        """
+        from datetime import datetime
+        from pathlib import Path
+        from collections import defaultdict
+    
+        # Fixture paths
+        fixtures_dir = Path(__file__).parent / "fixtures"
+        pdf_path = fixtures_dir / "hubballi_esa_nov2025.pdf"
+        csv_path = fixtures_dir / "hubballi_expected.csv"
+    
+        # Verify fixtures exist
+        assert pdf_path.exists(), f"Golden fixture PDF not found: {pdf_path}"
+        assert csv_path.exists(), f"Ground truth CSV not found: {csv_path}"
+    
+        # Load ground truth
+        ground_truth: list[dict[str, str]] = []
+        with open(csv_path, "r", encoding="utf-8") as f:
+            reader = csv.DictReader(f)
+            ground_truth = list(reader)
+    
+        assert len(ground_truth) > 0, "Ground truth CSV is empty"
+    
+        # Run OcrV2Engine extraction
+        engine = ocr.OcrV2Engine(dpi=300, grid_success_threshold=0.5)
+        with open(pdf_path, "rb") as f:
+            pdf_bytes = f.read()
+    
+>       extracted_lines = engine.extract(pdf_bytes)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_ocr_v2.py:728: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+app\modules\timetable\ocr.py:610: in extract
+    return TesseractOcrEngine(self.dpi).extract(data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app\modules\timetable\ocr.py:90: in extract
+    for img in convert_from_bytes(data, dpi=self.dpi):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\umarf\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pdf2image\pdf2image.py:359: in convert_from_bytes
+    return convert_from_path(
+C:\Users\umarf\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pdf2image\pdf2image.py:127: in convert_from_path
+    page_count = pdfinfo_from_path(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+pdf_path = 'C:\\Users\\umarf\\AppData\\Local\\Temp\\tmpy8xvhf_8', userpw = None
+ownerpw = None, poppler_path = None, rawdates = False, timeout = None
+first_page = None, last_page = None
+
+    def pdfinfo_from_path(
+        pdf_path: str,
+        userpw: str = None,
+        ownerpw: str = None,
+        poppler_path: str = None,
+        rawdates: bool = False,
+        timeout: int = None,
+        first_page: int = None,
+        last_page: int = None,
+    ) -> Dict:
+        """Function wrapping poppler's pdfinfo utility and returns the result as a dictionary.
+    
+        :param pdf_path: Path to the PDF that you want to convert
+        :type pdf_path: str
+        :param userpw: PDF's password, defaults to None
+        :type userpw: str, optional
+        :param ownerpw: PDF's owner password, defaults to None
+        :type ownerpw: str, optional
+        :param poppler_path: Path to look for poppler binaries, defaults to None
+        :type poppler_path: Union[str, PurePath], optional
+        :param rawdates: Return the undecoded data strings, defaults to False
+        :type rawdates: bool, optional
+        :param timeout: Raise PDFPopplerTimeoutError after the given time, defaults to None
+        :type timeout: int, optional
+        :param first_page: First page to process, defaults to None
+        :type first_page: int, optional
+        :param last_page: Last page to process before stopping, defaults to None
+        :type last_page: int, optional
+        :raises PDFPopplerTimeoutError: Raised after the timeout for the image processing is exceeded
+        :raises PDFInfoNotInstalledError: Raised if pdfinfo is not installed
+        :raises PDFPageCountError: Raised if the output could not be parsed
+        :return: Dictionary containing various information on the PDF
+        :rtype: Dict
+        """
+        try:
+            command = [_get_command_path("pdfinfo", poppler_path), pdf_path]
+    
+            if userpw is not None:
+                command.extend(["-upw", userpw])
+    
+            if ownerpw is not None:
+                command.extend(["-opw", ownerpw])
+    
+            if rawdates:
+                command.extend(["-rawdates"])
+    
+            if first_page:
+                command.extend(["-f", str(first_page)])
+    
+            if last_page:
+                command.extend(["-l", str(last_page)])
+    
+            # Add poppler path to LD_LIBRARY_PATH
+            env = os.environ.copy()
+            if poppler_path is not None:
+                env["LD_LIBRARY_PATH"] = poppler_path + ":" + env.get("LD_LIBRARY_PATH", "")
+            proc = Popen(command, env=env, stdout=PIPE, stderr=PIPE)
+    
+            try:
+                out, err = proc.communicate(timeout=timeout)
+            except TimeoutExpired:
+                proc.kill()
+                outs, errs = proc.communicate()
+                raise PDFPopplerTimeoutError("Run poppler poppler timeout.")
+    
+            d = {}
+            for field in out.decode("utf8", "ignore").split("\n"):
+                sf = field.split(":")
+                key, value = sf[0], ":".join(sf[1:])
+                if key != "":
+                    d[key] = (
+                        int(value.strip())
+                        if key in PDFINFO_CONVERT_TO_INT
+                        else value.strip()
+                    )
+    
+            if "Pages" not in d:
+                raise ValueError
+    
+            return d
+    
+        except OSError:
+>           raise PDFInfoNotInstalledError(
+                "Unable to get page count. Is poppler installed and in PATH?"
+            )
+E           pdf2image.exceptions.PDFInfoNotInstalledError: Unable to get page count. Is poppler installed and in PATH?
+
+C:\Users\umarf\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pdf2image\pdf2image.py:607: PDFInfoNotInstalledError
+=========================== short test summary info ===========================
+FAILED tests/test_ocr_v2.py::test_hubballi_golden_fixture - pdf2image.excepti...
+============================== 1 failed in 1.91s ==============================

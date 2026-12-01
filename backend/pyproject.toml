@@ -1,0 +1,40 @@
+[project]
+name = "exam-system"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.110", "uvicorn[standard]>=0.29", "sqlalchemy>=2.0", "alembic>=1.13",
+  "psycopg[binary]>=3.1", "pydantic-settings>=2.2", "redis>=5.0", "celery>=5.3",
+  "python-json-logger>=3.1", "pyjwt>=2.8", "pdfplumber>=0.11", "ortools>=9.12", "pdf2image>=1.17", "pytesseract>=0.3", "pillow>=10", "reportlab>=4.0", "tzdata>=2024.1", "jinja2>=3.1", "python-multipart>=0.0.9", "email-validator>=2.1", "opencv-python-headless>=4.8.0.74",
+]
+[project.optional-dependencies]
+dev = ["hypothesis>=6.100", "pytest>=8", "pytest-cov>=5", "httpx>=0.27", "ruff>=0.4", "mypy>=1.10"]
+push = ["pywebpush>=2.0"]  # only needed when NOTIFICATION_PROVIDER includes "webpush"
+[tool.setuptools.package-data]
+# non-Python files that must ship with the package (fonts for PDFs, built-in order templates)
+app = ["assets/fonts/*", "assets/brand/*", "templates/orders/*.html"]
+
+[tool.setuptools.packages.find]
+# flat layout holds both app/ and alembic/; only app/ is the package (fixes `pip install -e .` on a full checkout)
+include = ["app*"]
+
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E","F","I","UP","B"]
+ignore = ["B008","E501","UP042"]
+[tool.mypy]
+strict = true
+plugins = []
+[[tool.mypy.overrides]]
+module = ["celery.*", "pdfplumber.*", "reportlab.*", "pytesseract.*", "pdf2image.*", "pywebpush.*", "sentry_sdk.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["fitz", "fitz.*", "pymupdf", "pymupdf.*"]
+ignore_missing_imports = true
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "gate: gate test (requires special fixtures or resources)",
+]

@@ -1,0 +1,5 @@
+# ADR-0006 Soft minimum gap as a two-stage CP-SAT solve
+Context: students should not have back-to-back papers (default gap 1 day) but a short exam window must still yield a timetable, listing the back-to-back cases instead of failing.
+Decision: hard rules (one date per conflicting pair, capacity, holidays) stay constraints. The gap is a weighted penalty (shared students per course pair). Stage 1 minimises the penalty; stage 2 fixes that cost and minimises the exam span, capped in time (a FEASIBLE compact result is accepted). The same rule also runs as a validation rule (severity warning) so uploaded or hand-edited timetables are checked identically.
+Alternatives: single weighted objective (stage 1 and 2 fight, proofs of optimality slow: a 15 s timeout on a small case); treat the gap as a hard constraint (fails on short windows, contradicts the requirement).
+Consequences: gap-free whenever the window allows (10k students, 20 days: 8.8 s); on short windows the report lists every back-to-back student. Measured in docs/BENCHMARKS.md.

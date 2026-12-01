@@ -1,0 +1,59 @@
+srn,name,department,branch,semester,email
+02FE25BCS414,Ajay Kulkarni,Computer Science and Engineering,General,VII,02fe25bcs414@example.test
+01FE25BCS001,Bhavana Gowda,Computer Science and Engineering,General,VII,01fe25bcs001@example.test
+01FE25BCS002,Yogesh Patil,Computer Science and Engineering,General,VII,01fe25bcs002@example.test
+01FE25BCI001,Girish Shetkar,Computer Science and Engineering (Artificial Intelligence),Artificial Intelligence,VII,01fe25bci001@example.test
+01FE25BCI002,Pallavi Joshi,Computer Science and Engineering (Artificial Intelligence),Artificial Intelligence,VII,01fe25bci002@example.test
+01FE25BCV001,Rahul Shetkar,Civil Engineering,General,VII,01fe25bcv001@example.test
+01FE25BCV002,Suresh Naik,Civil Engineering,General,VII,01fe25bcv002@example.test
+01FE25BME001,Sneha Naik,Mechanical Engineering,General,VII,01fe25bme001@example.test
+01FE25BME002,Shruthi Shetkar,Mechanical Engineering,General,VII,01fe25bme002@example.test
+01FE25BEC001,Karthik Kamath,Electronics and Communication Engineering,General,VII,01fe25bec001@example.test
+01FE25BEC002,Pooja Koppad,Electronics and Communication Engineering (Industry Integrated),Industry Integrated,VII,01fe25bec002@example.test
+01FE25BAR401,Vivek Hiremath,Automation and Robotics,General,VII,01fe25bar401@example.test
+01FE25BAR402,Nandini Kulkarni,Automation and Robotics,General,VII,01fe25bar402@example.test
+01FE25BBT016,Harish Desai,Biotechnology,General,VII,01fe25bbt016@example.test
+01FE25BBT017,Vivek Joshi,Biotechnology,General,VII,01fe25bbt017@example.test
+01FE24BEE001,Suresh Poojari,Electrical and Electronics Engineering,General,VII,01fe24bee001@example.test
+01FE24BEE002,Lavanya Mulimani,Electrical and Electronics Engineering,General,VII,01fe24bee002@example.test
+01FE23BEV009,Vivek Koppad,Electronics and Communication Engineering (VLSI Design and Technology),VLSI Design and Technology,VII,01fe23bev009@example.test
+01FE23BEV010,Meghana Hiremath,Electronics and Communication Engineering (VLSI Design and Technology),VLSI Design and Technology,VII,01fe23bev010@example.test
+01FE22BCS050,Meghana Joshi,Computer Science and Engineering,General,V,01fe22bcs050@example.test
+01FE22BCS101,Rukmini Hegde,Computer Science and Engineering,General,VII,01fe22bcs101@example.test
+01FE22BCS102,Meghana Shetty,Computer Science and Engineering,General,VII,01fe22bcs102@example.test
+01FE22BCS103,Ajay Iyer,Computer Science and Engineering,General,VII,01fe22bcs103@example.test
+01FE22BCS104,Ananya Banakar,Computer Science and Engineering,General,VII,01fe22bcs104@example.test
+01FE22BCS105,Sanjay Bhat,Computer Science and Engineering,General,VII,01fe22bcs105@example.test
+01FE22BCS106,Kavya Banakar,Computer Science and Engineering,General,VII,01fe22bcs106@example.test
+01FE22BCS107,Ritika Menon,Computer Science and Engineering,General,VII,01fe22bcs107@example.test
+01FE23BCS101,Yogesh Poojari,Computer Science and Engineering,General,V,01fe23bcs101@example.test
+01FE23BCS102,Spandana Poojari,Computer Science and Engineering,General,V,01fe23bcs102@example.test
+01FE23BCS103,Suresh Kulkarni,Computer Science and Engineering,General,V,01fe23bcs103@example.test
+01FE23BCS104,Pallavi Kamath,Computer Science and Engineering,General,V,01fe23bcs104@example.test
+01FE23BCS105,Umesh Patil,Computer Science and Engineering,General,V,01fe23bcs105@example.test
+01FE22BCI101,Akash Koppad,Computer Science and Engineering (Artificial Intelligence),Artificial Intelligence,VII,01fe22bci101@example.test
+01FE22BCI102,Nikhil Iyer,Computer Science and Engineering (Artificial Intelligence),Artificial Intelligence,VII,01fe22bci102@example.test
+01FE22BCI103,Yashas Hiremath,Computer Science and Engineering (Artificial Intelligence),Artificial Intelligence,VII,01fe22bci103@example.test
+01FE22BCI104,Yogesh Koppad,Computer Science and Engineering (Artificial Intelligence),Artificial Intelligence,VII,01fe22bci104@example.test
+01FE22BCV101,Rafeeq Gowda,Civil Engineering,General,VII,01fe22bcv101@example.test
+01FE22BCV102,Deepak Menon,Civil Engineering,General,VII,01fe22bcv102@example.test
+01FE22BCV103,Sahana Iyer,Civil Engineering,General,VII,01fe22bcv103@example.test
+01FE22BCV104,Rahul Hiremath,Civil Engineering,General,VII,01fe22bcv104@example.test
+01FE22BME101,Divya Bhat,Mechanical Engineering,General,VII,01fe22bme101@example.test
+01FE22BME102,Spandana Bhat,Mechanical Engineering,General,VII,01fe22bme102@example.test
+01FE22BME103,Pallavi Shetty,Mechanical Engineering,General,VII,01fe22bme103@example.test
+01FE22BME104,Aarav Iyer,Mechanical Engineering,General,VII,01fe22bme104@example.test
+01FE22BEC101,Shashank Hiremath,Electronics and Communication Engineering,General,VII,01fe22bec101@example.test
+01FE22BEC102,Umesh Hiremath,Electronics and Communication Engineering,General,VII,01fe22bec102@example.test
+01FE22BEC103,Ajay Banakar,Electronics and Communication Engineering,General,VII,01fe22bec103@example.test
+01FE22BEC201,Divya Mulimani,Electronics and Communication Engineering (Industry Integrated),Industry Integrated,VII,01fe22bec201@example.test
+01FE22BEC202,Tejaswini Menon,Electronics and Communication Engineering (Industry Integrated),Industry Integrated,VII,01fe22bec202@example.test
+01FE22BAR405,Nandini Joshi,Automation and Robotics,General,VII,01fe22bar405@example.test
+01FE22BAR406,Rafeeq Banakar,Automation and Robotics,General,VII,01fe22bar406@example.test
+01FE22BBT018,Vivek Mulimani,Biotechnology,General,VII,01fe22bbt018@example.test
+01FE22BBT019,Sneha Desai,Biotechnology,General,VII,01fe22bbt019@example.test
+01FE22BEE003,Shruthi Desai,Electrical and Electronics Engineering,General,VII,01fe22bee003@example.test
+01FE22BEE004,Shruthi Shetty,Electrical and Electronics Engineering,General,VII,01fe22bee004@example.test
+01FE22BEV011,Nandini Patil,Electronics and Communication Engineering (VLSI Design and Technology),VLSI Design and Technology,VII,01fe22bev011@example.test
+01FE22BEV012,Karthik Banakar,Electronics and Communication Engineering (VLSI Design and Technology),VLSI Design and Technology,VII,01fe22bev012@example.test
+01FE22BEV013,Ravi Desai,Electronics and Communication Engineering (VLSI Design and Technology),VLSI Design and Technology,VII,01fe22bev013@example.test

@@ -1,0 +1,43 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env: { POSTGRES_USER: exam, POSTGRES_PASSWORD: exam, POSTGRES_DB: exam }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U exam" --health-interval 5s --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgresql+psycopg://exam:exam@localhost:5432/exam
+      DATABASE_URL: postgresql+psycopg://exam:exam@localhost:5432/exam
+    defaults: { run: { working-directory: backend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr poppler-utils
+      - run: pip install -e ".[dev,push]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: mypy app
+      # every doc, module README, setting, rule key, migration and API route must be documented
+      - run: cd .. && python scripts/check_docs.py
+      # migrations must go up, down and up again on PostgreSQL, and match the models exactly (no drift)
+      - run: alembic upgrade head && alembic downgrade base && alembic upgrade head
+      - run: alembic check
+      # full suite with a coverage gate (spec: >= 80 % on the engines; whole app is ~93 %)
+      - run: pytest --cov=app --cov-report=term --cov-fail-under=85
+  frontend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm install
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build

@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block heading %}Order: Paper Evaluation (Valuation){% endblock %}
+{% block body %}
+<p class="justify">You are hereby appointed as an evaluator for the answer scripts listed below for the {{ academic_year }}
+examinations. Collect the scripts from the Exam Section after the examination and return them with the marks list by the due date.</p>
+<table widths="16,34,16,14,20">
+  <tr><th>Course</th><th>Course name</th><th>Exam date</th><th>Scripts</th><th>Due date</th></tr>
+  {% for c in courses %}
+  <tr>
+    <td><b>{{ c.course_code }}</b></td><td>{{ c.course_name }}{% if c.remarks %}<br/><span class="muted">{{ c.remarks }}</span>{% endif %}</td>
+    <td>{{ c.exam_date or "Not scheduled" }}</td><td>{{ c.scripts }}</td><td>{{ c.due_date or "As notified" }}</td>
+  </tr>
+  {% endfor %}
+</table>
+<p>Total scripts: <b>{{ total_scripts }}</b> (approximate; the exact count is on the packet).</p>
+{% endblock %}

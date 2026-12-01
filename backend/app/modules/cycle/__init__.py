@@ -1,0 +1,1 @@
+"""Exam cycle registry module."""

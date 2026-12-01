@@ -1,0 +1,86 @@
+@import "./theme/tokens.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  img, video, canvas { max-width: 100%; height: auto; }
+  p, li, dd, dt, h1, h2, h3, h4, label, td, th { overflow-wrap: break-word; }
+  body { @apply bg-page text-charcoal font-sans antialiased; font-size: 14px; line-height: 1.55; font-feature-settings: "cv11", "ss01"; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-brand; }
+  ::selection { background: rgb(var(--brand) / 0.18); }
+  h1, h2, h3 { @apply text-ink; letter-spacing: -0.012em; }
+  /* slim, neutral scrollbars (tables and nav scroll sideways on small screens) */
+  * { scrollbar-width: thin; scrollbar-color: rgb(var(--ink-muted) / 0.35) transparent; }
+  ::-webkit-scrollbar { height: 8px; width: 8px; }
+  ::-webkit-scrollbar-thumb { background: rgb(var(--ink-muted) / 0.3); border-radius: 999px; }
+  select { @apply cursor-pointer; }
+  input[type="checkbox"], input[type="radio"] { accent-color: rgb(var(--brand)); }
+}
+@layer components {
+  .label { @apply text-label font-semibold uppercase text-ink-muted; }
+  .table-head th { @apply bg-surface-alt px-4 py-3 text-left text-label font-semibold uppercase text-ink-muted; border-bottom: 1px solid rgb(var(--line)); }
+  .table-body td { @apply border-t border-line px-3 py-2.5 text-[13px]; }
+  @media (min-width: 640px) { .table-body td { padding: 0.75rem 1rem; } }
+  .table-body tr { transition: background-color .15s ease; }
+  .table-body tr:nth-child(even) td { background: rgb(var(--surface-alt) / 0.6); }
+  .table-body tr:hover td { background: rgb(var(--brand-light) / 0.55); }
+  .link { @apply font-semibold uppercase tracking-wider text-brand underline-offset-4 hover:text-brand-dark hover:underline; font-size: 0.6875rem; }
+}
+
+/* ------------------------------------------------------------------ motion system
+ * One calm language for the whole app: short fades + small upward slides, one easing curve, no bounce, no looping
+ * decoration. Durations: 150ms (hover/press), 250ms (overlays), 450ms (page/content entrance).
+ * Everything below is disabled by the prefers-reduced-motion rule. */
+:root { --ease: cubic-bezier(.22,.61,.36,1); }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes enter { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes enterRight { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: none; } }
+@keyframes enterLeft { from { opacity: 0; transform: translateX(-20px); } to { opacity: 1; transform: none; } }
+@keyframes scaleIn { from { opacity: 0; transform: scale(.97) translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes dropIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+@keyframes growX { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes routeBar { 0% { transform: scaleX(0); opacity: 1; } 70% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+@keyframes ring { 0% { box-shadow: 0 0 0 0 rgb(var(--brand) / .30); } 100% { box-shadow: 0 0 0 10px rgb(var(--brand) / 0); } }
+@keyframes fillUp { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+@layer components {
+  .fade-in { animation: fade .35s var(--ease) both; }
+  .rise { animation: enter .5s var(--ease) both; }
+  .pop-in { animation: scaleIn .28s var(--ease) both; }
+  .slide-down, .alert-in { animation: dropIn .3s var(--ease) both; }
+  .enter-right { animation: enterRight .7s var(--ease) .1s both; }
+  .enter-left { animation: enterLeft .6s var(--ease) both; }
+  .grow-x { transform-origin: left; animation: growX .9s var(--ease) .2s both; }
+  .pulse-ring { animation: ring 2.6s var(--ease) infinite; }
+  .route-bar { transform-origin: left; animation: routeBar .7s var(--ease) both; }
+  .fill-up { transform-origin: bottom; animation: fillUp .9s var(--ease) both; }
+  .skeleton { border-radius: .5rem; background: linear-gradient(90deg, rgb(var(--line)/.55) 25%, rgb(var(--line)/.2) 50%, rgb(var(--line)/.55) 75%); background-size: 200% 100%; animation: shimmer 1.6s linear infinite; }
+  .stagger > * { animation: enter .5s var(--ease) both; }
+  .table-body tr { animation: fade .4s var(--ease) both; }
+  .lift { transition: box-shadow .2s var(--ease), border-color .2s var(--ease); }
+  .lift:hover { box-shadow: var(--shadow-lift); border-color: rgb(var(--ink-muted) / .35); }
+}
+.stagger > *:nth-child(1) { animation-delay: 60ms; }
+.stagger > *:nth-child(2) { animation-delay: 120ms; }
+.stagger > *:nth-child(3) { animation-delay: 180ms; }
+.stagger > *:nth-child(4) { animation-delay: 240ms; }
+.stagger > *:nth-child(5) { animation-delay: 300ms; }
+.stagger > *:nth-child(6) { animation-delay: 360ms; }
+.stagger > *:nth-child(7) { animation-delay: 420ms; }
+.stagger > *:nth-child(8) { animation-delay: 480ms; }
+.stagger > *:nth-child(9) { animation-delay: 540ms; }
+.stagger > *:nth-child(10) { animation-delay: 600ms; }
+.table-body tr:nth-child(1) { animation-delay: 64ms; }
+.table-body tr:nth-child(2) { animation-delay: 88ms; }
+.table-body tr:nth-child(3) { animation-delay: 112ms; }
+.table-body tr:nth-child(4) { animation-delay: 136ms; }
+.table-body tr:nth-child(5) { animation-delay: 160ms; }
+.table-body tr:nth-child(6) { animation-delay: 184ms; }
+.table-body tr:nth-child(7) { animation-delay: 208ms; }
+.table-body tr:nth-child(8) { animation-delay: 232ms; }
+.table-body tr:nth-child(9) { animation-delay: 256ms; }
+.table-body tr:nth-child(10) { animation-delay: 280ms; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+@media print { header, nav, footer, .no-print { display: none !important; } body { background: rgb(var(--surface)); } }
