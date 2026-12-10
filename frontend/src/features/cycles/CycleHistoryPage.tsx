@@ -77,7 +77,7 @@ export function CycleHistoryPage() {
       setOnlyYear(false);
       // Refresh history list, update global selector, and switch to the new cycle
       await load();
-      refreshCycles(created.id);
+      refreshCycles();
       setCycleById(created.id);
     } catch (e) { setError(errorText(e)); }
     finally { setBusy(false); }

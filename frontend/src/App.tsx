@@ -2,6 +2,7 @@ import { Navigate, Route, Routes } from "react-router-dom";
 import { RequireAuth, homeFor, useAuth, type Role } from "./auth/AuthContext";
 import { AdminLayout, PortalLayout } from "./components/Layout";
 import { CycleProvider } from "./cycle/CycleContext";
+import { NotificationProvider } from "./components/NotificationContext";
 import { AdminLogin, Login } from "./pages/Login";
 import { Dashboard } from "./features/workflow/Dashboard";
 import { RegistrationPage } from "./features/registration/RegistrationPage";
@@ -39,7 +40,11 @@ function RequireNonPrincipalAdmin({ children }: { children: JSX.Element }) {
 
 /** Signed-in area for some roles, with the selected exam cycle available to every screen. */
 const Area = ({ roles, children }: { roles: Role[]; children: JSX.Element }) => (
-  <RequireAuth roles={roles}><CycleProvider>{children}</CycleProvider></RequireAuth>
+  <RequireAuth roles={roles}>
+    <NotificationProvider>
+      <CycleProvider>{children}</CycleProvider>
+    </NotificationProvider>
+  </RequireAuth>
 );
 
 export function App() {

@@ -5,9 +5,19 @@ import { App } from "./App";
 import { AuthProvider } from "./auth/AuthContext";
 import "@fontsource-variable/inter";
 import "./index.css";
-import { registerServiceWorker } from "./push";
+import { registerSW } from "virtual:pwa-register";
 
-void registerServiceWorker(); // enables push notifications when the server has them switched on
+// Register service worker with auto-update
+const updateSW = registerSW({
+  onNeedRefresh() {
+    if (confirm("New version available! Reload to update?")) {
+      updateSW(true);
+    }
+  },
+  onOfflineReady() {
+    console.log("App ready to work offline");
+  },
+});
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

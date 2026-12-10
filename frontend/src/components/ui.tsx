@@ -258,3 +258,4 @@ export const PrintIcon = (p: IP) => <I {...p} d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-
 export const PinIcon = (p: IP) => <I {...p} size={14} d="M12 22s7-7.5 7-13a7 7 0 1 0-14 0c0 5.5 7 13 7 13zm0-10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" />;
 export const ShieldIcon = (p: IP) => <I {...p} size={26} d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zm-3-10 2 2 4-4" />;
 export const DatabaseIcon = (p: IP) => <I {...p} size={22} d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zm0 0v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" />;
+export const BellIcon = (p: IP) => <I {...p} size={20} d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0" />;

@@ -3,6 +3,8 @@ import { useAuth } from "../auth/AuthContext";
 import { useCycle } from "../cycle/CycleContext";
 import { Footer, Logo } from "./Brand";
 import { ArrowIcon, Badge, CalendarIcon, LogoutIcon, cx } from "./ui";
+import { NotificationBell } from "./NotificationBell";
+import { PWAInstallPrompt } from "./PWAInstallPrompt";
 
 /** Admin workflow order; used by the nav and by the "next step" button. */
 export const ADMIN_NAV = [
@@ -130,6 +132,7 @@ export function AdminLayout() {
               <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-ink-muted">{user.is_principal ? "Principal" : "Exam section admin"}</p>
             </div>
             <Avatar name={user.name} />
+            <NotificationBell />
             <button onClick={logout} aria-label="Log out" title="Log out" className="rounded-lg p-2 text-ink-muted transition-colors hover:bg-brand-light hover:text-brand max-sm:p-3"><LogoutIcon /></button>
           </div>
         </div>
@@ -168,6 +171,7 @@ export function AdminLayout() {
           <span className="transition-transform duration-200 group-hover:translate-x-1"><ArrowIcon /></span>
         </Link>
       )}
+      <PWAInstallPrompt />
     </div>
   );
 }
@@ -205,11 +209,13 @@ export function PortalLayout() {
               <p className="text-[11px] text-ink-muted">{sub}</p>
             </div>
             <Avatar name={user.name} />
+            <NotificationBell />
             <button onClick={logout} aria-label="Log out" title="Log out" className="rounded-lg p-2 text-ink-muted transition-colors hover:bg-brand-light hover:text-brand max-sm:p-3"><LogoutIcon /></button>
           </div>
         </div>
       </header>
       <main key={loc.pathname} className="fade-in mx-auto w-full min-w-0 max-w-7xl flex-1 space-y-6 px-4 py-6 sm:px-6"><Outlet /><Footer /></main>
+      <PWAInstallPrompt />
     </div>
   );
 }

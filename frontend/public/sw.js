@@ -7,12 +7,32 @@ self.addEventListener("push", (event) => {
   let data = {};
   try { data = event.data ? event.data.json() : {}; } catch { data = { title: "Exam notification", body: event.data ? event.data.text() : "" }; }
   const title = data.title || "Exam notification";
-  event.waitUntil(self.registration.showNotification(title, {
-    body: data.body || "",
-    tag: data.tag || undefined,
-    data: { url: data.url || "/" },
-    renotify: false,
-  }));
+  
+  // Show notification with red badge
+  event.waitUntil(
+    self.registration.showNotification(title, {
+      body: data.body || "",
+      tag: data.tag || undefined,
+      data: { url: data.url || "/" },
+      renotify: false,
+      badge: "/brand/icon-192.png",
+      icon: "/brand/icon-192.png",
+      requireInteraction: true, // Keeps notification visible until user interacts
+      vibrate: [200, 100, 200], // Vibration pattern for mobile
+    }).then(() => {
+      // Notify all open clients about the push
+      return self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(clients => {
+        clients.forEach(client => {
+          client.postMessage({
+            type: "PUSH_RECEIVED",
+            title: data.title,
+            body: data.body,
+            url: data.url
+          });
+        });
+      });
+    })
+  );
 });
 
 self.addEventListener("notificationclick", (event) => {

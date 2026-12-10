@@ -1,6 +1,15 @@
-{ "name": "KLE Tech Exam Management (ISA)", "short_name": "KLE Exams", "start_url": "/", "display": "standalone",
-  "background_color": "#ffffff", "theme_color": "#C8102E",
+{ 
+  "name": "KLE Tech Exam Management (ISA)", 
+  "short_name": "KLE Exams", 
+  "description": "Exam management system for KLE Technological University with real-time notifications",
+  "start_url": "/", 
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff", 
+  "theme_color": "#C8102E",
+  "categories": ["education", "productivity"],
   "icons": [
-    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }
-  ] }
+    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
